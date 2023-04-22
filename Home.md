@@ -252,10 +252,14 @@ The report can be exported to various formats such as CSV, Excel, and PDF for fu
 
 ## Changelog:
 
-#### Version 1.3
+### [1.3] - 2023-04-22
+- Moved the lib functions to separate functions for better codebase management
+- Fixed the issue of missing records in downloaded reports
+- Renamed the EmailVars class to pulse_emailvars for improved clarity and consistency
 
-1. Moved the lib functions to separate functions.
-2. Fixed the issue of missing records in downloaded reports.
-3. Renamed the EmailVars class into pulse_emailvars.
-
+### [1.0] - 2019-08-17
+- Initial release of the Pulse plugin for Moodle
+- Supports notifications for module availability and completion
+- Supports credits for completion of specific modules
+- Includes presets for easy setup and configuration
 
