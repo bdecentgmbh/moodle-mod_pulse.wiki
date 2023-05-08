@@ -1,18 +1,23 @@
-# Pulse
+# About Pulse 
+
+## Pulse — free version
 
 Pulse is an activity plugin for Moodle that enhances student engagement and compliance by sending notifications to students when modules become available to them. One of the key features of Pulse is its support for availability restrict access methods. With Pulse, course creators can easily notify students when they have completed other modules and are now eligible to access new content. Additionally, Pulse can be used to send course welcome messages.
 
 Pulse also has its own completion criteria, such as approval from specified course roles, marking it as complete by the user, and completion upon availability. Pulse helps with creation and setup using presets, enabling course creators to easily import configurations from preset files.
 
-## Pulse PRO
+## Pulse Pro — paid version
 
-PulsePro is an advanced version of the mod_pulse plugin and a Moodle general-type plugin. It extends the main feature of Pulse by providing options to create unlimited presets, customizes existing presets, and more. Another key feature of PulsePro is reactions, which allows teachers to approve any user without accessing the LMS. Students can also mark their Pulse completion and share their opinions about the course/pulse using reactions.
+Pulse Pro is an advanced version of the mod_pulse plugin and a Moodle general-type (local) plugin. It extends the main feature of Pulse by providing options to create unlimited presets, customizes existing presets, and more. Another key feature of Pulse Pro is reactions, which allows teachers to approve any user without accessing the LMS. Students can also mark their Pulse completion and share their opinions about the course/pulse using reactions.
 
-With PulsePro reports, administrators can view user reactions, notification reports for each user, approval status, and other relevant data. PulsePro also supports credits methods, which means that students will receive credits to their accounts when the Pulse becomes available to them. Course creators can use Pulse to give credits for completion of other modules using Pulse with availability conditions.
+With Pulse Pro reports, administrators can view user reactions, notification reports for each user, approval status, and other relevant data. PulsePro also supports credits methods, which means that students will receive credits to their accounts when the Pulse becomes available to them. Course creators can use Pulse to give credits for completion of other modules using Pulse with availability conditions.
 
 By understanding how Pulse sends notifications, you can optimize the plugin's settings to best meet your course's needs. Pulse and PulsePro are powerful tools that can significantly enhance student engagement and compliance in Moodle courses.
 
-## Installation and Initial Setup.
+
+# Installation and initial setup
+
+## Installation
 
 You can install the Pulse plugin using the Moodle plugin installer. Here are the steps to follow:
 
@@ -34,7 +39,7 @@ Alternatively, you can also install the Pulse plugin manually. Here are the step
 6. Follow the prompts to install the plugin.
 
 
-## Global Configuration Options.
+## Global Configuration Options
 
 Pulse Pro comes with global configurations
 
@@ -57,6 +62,8 @@ The "Notification Header" and "Notification Footer" settings allow you to add a 
 It's important to note that these settings are global and will apply to all Pulse Pro activities in your Moodle instance. You can access these settings by navigating to the Pulse Pro settings page in your Moodle administration panel.
 
 ![globalsettings-pulsepro](https://lmsacelab.com/doc-images/global-settings.png)
+
+# Key features
 
 ## Invitation
 
@@ -86,7 +93,7 @@ Pulse provides separate options for the invitation subject and content. Tags are
 
 ![invitation-pulse](https://lmsacelab.com/doc-images/invitation.png)
 
-### Pulse Pro Invitations
+### Additional Pro features for Invitations
 
 Pulse Pro offers even more reliable invitations and additional features. In the Pro version, you can set invitation recipients by course role. For example, if you set the recipient role as "teacher", course teachers will receive notifications for each student.
 
@@ -141,9 +148,9 @@ It's worth noting that reminders will not be sent if the pulse instance is not c
 
 ![secondreminder-pulsepro](https://lmsacelab.com/doc-images/second-reminder.png)
 
-## Feature: Credits
+## Award credits
 
-PulsePro provides another great feature, credits, which can help motivate students to engage with the course by giving them rewards for completing modules or meeting certain criteria.
+Pulse Pro provides another great feature, credits, which can help motivate students to engage with the course by giving them rewards for completing modules or meeting certain criteria.
 
 Credits are awarded to students through a scheduled task called "*`local_pulsepro\task\credits`*". When this task is triggered, it retrieves a list of Pulse instances and filters qualified course participants to assign credits. The task then splits the records based on the configured limit in global settings and sets up an ad-hoc task for each set of users. The credits are updated in the user's profile field when the ad hoc task is running.
 
@@ -160,7 +167,7 @@ In summary, Pulse's credit feature is a valuable tool for motivating students an
 
 ![credits-pulsepro](https://lmsacelab.com/doc-images/credit.png)
 
-## Feature: Reactions
+## Reactions
 
 PulsePro includes a reactions feature that enables recipients of notifications to react directly from the email without being logged into the platform. This feature uses tokenized links, which are valid for a configurable amount of time (set in the global settings). Once the configured amount of time elapses, the recipient can still react, but they will need to log into the platform.
 
@@ -192,7 +199,7 @@ The reactions feature provides an easy way to get immediate responses to notific
 
 ![reaction-config-pulsepro](https://lmsacelab.com/doc-images/reaction-placeholder.png)
 
-## Feature: Pulse Presets
+## Pulse Presets
 
 Pulse Presets are a set of pre-configured settings for Pulse activities that can be saved and reused later, making it easier for teachers to create and manage Pulse activities. Admins can create and customize presets for teachers, allowing them to easily use Pulse for common tasks without having to configure each Pulse activity manually.
 
@@ -204,7 +211,7 @@ Pulse Presets improve the usability of Pulse, given its complexity and various u
 
 ![presets-pulsepro](https://lmsacelab.com/doc-images/pulse-presets.png)
 
-## Feature: Completion
+## Completion
 
 One of the key features of Pulse is its support for completion criteria, which allows course creators to specify when an activity is considered complete. In this document, we will describe the three completion criteria available in Pulse: Complete When Available, Self Mark Completed, and Require Approval.
 
@@ -250,7 +257,7 @@ The report includes the following information:
 
 The report can be exported to various formats such as CSV, Excel, and PDF for further analysis or sharing. This report helps course creators and administrators to track the progress of their students, monitor engagement, and identify areas where improvements can be made.
 
-## Troubleshooting Hints
+# Troubleshooting Hints
 
 By following these troubleshooting hints, you should be able to diagnose and resolve common issues with Pulse in Moodle. If you continue to experience issues, consider reaching out to the Moodle community or contacting the Pulse support team for further assistance.
 
@@ -272,7 +279,7 @@ Please note that upgrading the server configuration may not always be necessary 
 
 8. **Course end date:** Check that the course end date is correctly set and that all course activities and resources are available until the end of the course. Verify that any access restrictions or conditions are properly configured to allow students to complete the course on time.
 
-## Changelog:
+# Changelog:
 
 ### [1.3] - 2023-04-22
 - Moved the lib functions to separate functions for better codebase management
