@@ -40,31 +40,6 @@ The new Pulse architecture comprises the following key components:
 4. Automation Actions:
    These represent the outcomes of the automation, determining what actually happens. They are built in a modular way, with the initial scope primarily focusing on notifications.
 
-
-## General requirements and notes
-
-1. Ensure compatibility with Moodle versions 4.0 through 4.2.
-2. Moodle Workplace should be managed by the customer.
-3. Implement automated tests for all essential features.
-4. Provide extensive documentation.
-5. Follow best practices in Moodle development.
-6. Include help texts for each setting.
-7. Implement conditions as sub-plugins of type "pulse condition" in mod_pulse.
-8. Implement notifications as sub-plugins of type "pulse action" in mod_pulse.
-9. Send notifications only under the following conditions:
-   - The user has an active enrollment.
-   - The user is not suspended.
-   - The course is not hidden (it's acceptable if the course is in a hidden category).
-   - The course has a start date in the past.
-   - The course has no end date or an end date in the future.
-10. Include a warning message on the automation page within the course if any of these conditions are not met, with clear instructions on how to resolve them.
-11. In the future, replace the notification features currently available in the Pulse activity with automation instances. The Pulse activity will remain for completion workflows and as a trigger for automation instances via the availability concept for special/edge cases.
-12. Support filters for all notifications and ensure text editors have a file area.
-13. Ensure Moodle Plugin CI passes for the following environments:
-    - Database: Postgres & MariaDB
-    - PHP: 7.4 & 8.0
-    - Moodle 4.0, 4.1, and 4.2.
-
 # Pulse - General settings
 
 **Detailed log**
