@@ -234,7 +234,8 @@ Automation templates can function in different ways based on their configuration
    ***Disabled:*** Turns off the automation template and its instances. Users can still enable instances individually if needed. Disabling the template may prompt the user to decide whether to disable all existing instances based on the template or only the template itself and not its instances.
 
 6. **Tags**
-      Add tags to this template for administrative purposes. Tags can help categorize and organize templates.
+
+   Add tags to this template for administrative purposes. Tags can help categorize and organize templates.
 
 7. **Available for tenants**
 
