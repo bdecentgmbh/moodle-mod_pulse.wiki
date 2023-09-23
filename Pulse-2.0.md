@@ -185,20 +185,22 @@ Clicking on this delete icon will remove the specific automation instances from 
 # General settings
 
 1. **Title**
-Provide a title for this automation template. This title is for administrative purposes and helps in identifying the template.
 
-2. **Reference**
-Assign a reference to this automation template. This identifier is also for administrative purposes and assists in uniquely identifying the template.
+   Provide a title for this automation template. This title is for administrative purposes and helps in identifying the template.
+
+2. **Preference**
+
+   Assign a reference to this automation template. This identifier is also for administrative purposes and assists in uniquely identifying the template.
 
 3. **Visibility**
 
-This option allows you to show or hide the automation template on the Automation Templates list.
+   This option allows you to show or hide the automation template on the Automation Templates list.
 
    ***Note:*** If hidden, users won't be able to create new instances based on this template, but existing instances will still be available.
 
 4. **Internal Notes**
 
-Include any internal notes or information related to this automation template that will be visible on this template.
+   Include any internal notes or information related to this automation template that will be visible on this template.
 
 5. **Status**
 
@@ -214,11 +216,11 @@ Include any internal notes or information related to this automation template th
 
 7. **Available for tenants**
 
-Specify for which Moodle Workplace tenants this template should be available. Select one or more tenants to make the template accessible to specific groups.
+   Specify for which Moodle Workplace tenants this template should be available. Select one or more tenants to make the template accessible to specific groups.
 
 8. **Available in Course Categories**
 
-Choose the course categories where this template should be available. Select one or more categories to determine where users can create instances based on this template.
+   Choose the course categories where this template should be available. Select one or more categories to determine where users can create instances based on this template.
 
 ![Pulse-automation-template - Edit settings](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/d4220218-02f2-4069-ace5-bcf05953250c)
 
