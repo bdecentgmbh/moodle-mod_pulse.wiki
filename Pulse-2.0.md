@@ -558,17 +558,11 @@ Clicking on this delete icon will remove the specific automation instances from 
 
       Choose the option on the Dynamic content:
 
-      **None:**
+      **None:** This option will disable the Dynamic content of the notification on the automation instances.
 
-      This option will disable the Dynamic content of the notification on the automation instances.
+      ***Page:*** When you select the 'Page' activity option in Dynamic content, the 'Content Type' and 'Content Length' options will become visible.
 
-      ***Page:***
-
-      When you select the 'Page' activity option in Dynamic content, the 'Content Type' and 'Content Length' options will become visible.
-
-      ***Book:***
-
-      When you select the 'Book' activity option in Dynamic content, the 'Content Type' and 'Content Length' and 'Chapters' options will become visible.
+      ***Book:*** When you select the 'Book' activity option in Dynamic content, the 'Content Type' and 'Content Length' and 'Chapters' options will become visible.
 
 12. **Content Type**
 
