@@ -264,7 +264,7 @@ Choose the course categories where this template should be available. Select one
 
    **Custom:** If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
 
-***Sender email:*** You can enter a specific email address to be used as the sender.
+   ***Sender email:*** You can enter a specific email address to be used as the sender.
 
 2. **Schedule**
 
@@ -314,15 +314,15 @@ Choose the course categories where this template should be available. Select one
 
 10. **Static Content**
 
-   The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
+      The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
 
 11. **Footer Content**
 
-   The context of notifications refers to the information and elements placed at the bottom of a notification message.
+      The context of notifications refers to the information and elements placed at the bottom of a notification message.
 
 12. **Preview**
 
-   Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
+      Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
 
 ![Pulse-automation-template - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/b46142ed-a4f5-445a-b2ef-98691cb3bcfd)
 
@@ -541,67 +541,67 @@ Any changes made to the automation template will impact all instances where the 
 
 10. **Static Content**
 
-The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
+      The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
 
-*`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Static Content' in the instance; otherwise, the automation templates option of the 'Static Content' will be applied.`*
+      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Static Content' in the instance; otherwise, the automation templates option of the 'Static Content' will be applied.`*
 
 11. **Dynamic Content**
 
-Select an activity within the course to add content below the static content. This is only available in the automation instance within the course.
+      Select an activity within the course to add content below the static content. This is only available in the automation instance within the course.
 
-*`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Dynamic Content' in the instance; otherwise, the automation templates option of the 'Dynamic Content' will be applied.`*
+      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Dynamic Content' in the instance; otherwise, the automation templates option of the 'Dynamic Content' will be applied.`*
 
-Choose the option on the Dynamic content:
+      Choose the option on the Dynamic content:
 
-**None:**
+      **None:**
 
-This option will disable the Dynamic content of the notification on the automation instances.
+      This option will disable the Dynamic content of the notification on the automation instances.
 
-***Page:***
+      ***Page:***
 
-When you select the 'Page' activity option in Dynamic content, the 'Content Type' and 'Content Length' options will become visible.
+      When you select the 'Page' activity option in Dynamic content, the 'Content Type' and 'Content Length' options will become visible.
 
-***Book:***
+      ***Book:***
 
-When you select the 'Book' activity option in Dynamic content, the 'Content Type' and 'Content Length' and 'Chapters' options will become visible.
+      When you select the 'Book' activity option in Dynamic content, the 'Content Type' and 'Content Length' and 'Chapters' options will become visible.
 
 12. **Content Type**
 
-Refers to the format of the content being used that helps to describe the type of data or information contained within a resource. Please note that this feature supports specific mod types, such as Page and Book.
+      Refers to the format of the content being used that helps to describe the type of data or information contained within a resource. Please note that this feature supports specific mod types, such as Page and Book.
 
-Choose the type of content to be added below the Dynamic content:
+      Choose the type of content to be added below the Dynamic content:
 
-**Description**: If this option is selected, the description of the chosen activity will be included in the body of the notification.
+      **Description**: If this option is selected, the description of the chosen activity will be included in the body of the notification.
 
-**Content**: If this option is chosen, the content of the selected activity will be included in the notification body.
+      **Content**: If this option is chosen, the content of the selected activity will be included in the notification body.
 
 14. **Content Length**
 
-Refers to the size or extent of a piece of content.
+      Refers to the size or extent of a piece of content.
 
-Choose the content length to include in the notification
+      Choose the content length to include in the notification
 
-**Teaser**: If chosen, only the first paragraph will be used, followed by a 'Read More' link.
+      **Teaser**: If chosen, only the first paragraph will be used, followed by a 'Read More' link.
 
-**Full, Linked**: If 'Full, Linked' is selected, the entire content shall be used with a link to the content provided after it.
+      **Full, Linked**: If 'Full, Linked' is selected, the entire content shall be used with a link to the content provided after it.
 
-**Full, Not Linked**: If 'Full, Not Linked' is selected, the entire content shall be used without a link to the content afterward.
+      **Full, Not Linked**: If 'Full, Not Linked' is selected, the entire content shall be used without a link to the content afterward.
 
 15. ***Chapters***
 
-Refer to the divisions or sections within a book that help organize and structure the content.
+      Refer to the divisions or sections within a book that help organize and structure the content.
 
-Select which chapters of the chosen activity will be included in the notification body. To view the chapter content, select the specific chapter using the 'Chapters' option and the content using the 'Content' option for the 'Book' activity.
+      Select which chapters of the chosen activity will be included in the notification body. To view the chapter content, select the specific chapter using the 'Chapters' option and the content using the 'Content' option for the 'Book' activity.
 
 15. **Footer Content**
 
-The context of notifications refers to the information and elements placed at the bottom of a notification message. This field supports filters and placeholders.
+      The context of notifications refers to the information and elements placed at the bottom of a notification message. This field supports filters and placeholders.
 
-*`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Footer Content' in the instance; otherwise, the automation templates option of the 'Footer Content' will be applied.`*
+      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Footer Content' in the instance; otherwise, the automation templates option of the 'Footer Content' will be applied.`*
 
 16. **Preview**
 
-Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
+      Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
 
 ![Pulse-automation-instances - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/e16ca2ac-c191-49cb-8c90-3089e1f852e3)
 
