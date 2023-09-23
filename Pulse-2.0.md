@@ -149,13 +149,9 @@ How many automation instances are using the template? The number in brackets ind
 
    This option is for enabling or disabling the template.
 
-   ***Enabled:***
+   ***Enabled:*** Allows instances of this template to be created. Enabling the template may also prompt the user to decide whether to enable all existing instances based on the template or only the template itself and not its instances.
 
-   Allows instances of this template to be created. Enabling the template may also prompt the user to decide whether to enable all existing instances based on the template or only the template itself and not its instances.
-
-   ***Disabled:***
-
-   Turns off the automation template and its instances. Users can still enable instances individually if needed. Disabling the template may prompt the user to decide whether to disable all existing instances based on the template or only the template itself and not its instances.
+   ***Disabled:*** Turns off the automation template and its instances. Users can still enable instances individually if needed. Disabling the template may prompt the user to decide whether to disable all existing instances based on the template or only the template itself and not its instances.
 
 6. **Tags**
 
@@ -178,37 +174,23 @@ How many automation instances are using the template? The number in brackets ind
 
    Choose the trigger events that will activate and be visible on the automation instances. You can select one or more of the following trigger options:
 
-   ***Activity Completion:***
+   ***Activity Completion:*** This automation will be triggered when an activity within the course is marked as completed. You will need to specify the activity within the automation instance.
 
-   This automation will be triggered when an activity within the course is marked as completed. You will need to specify the activity within the automation instance.
+   ***Course Completion:*** This automation will be triggered when the entire course is marked as completed, where this instance is used.
 
-   ***Course Completion:***
+   ***Enrolments:*** This automation will be triggered when a user is enrolled in the course where this instance is located.
 
-      This automation will be triggered when the entire course is marked as completed, where this instance is used.
+   ***Session:*** This automation will be triggered when a session is booked within the course. This trigger is only available within the course and should be selected within the automation instance.
 
-   ***Enrolments:***
-
-      This automation will be triggered when a user is enrolled in the course where this instance is located.
-
-   ***Session:***
-
-      This automation will be triggered when a session is booked within the course. This trigger is only available within the course and should be selected within the automation instance.
-
-   ***Cohort Membership:***
-
-      This automation will be triggered if the user is a member of one of the selected cohorts.
+   ***Cohort Membership:*** This automation will be triggered if the user is a member of one of the selected cohorts.
 
 2. **Trigger operator**
 
    Choose the operator that determines how the selected triggers are evaluated:
 
-   ***Any:***
+   ***Any:*** At least one of the selected triggers must occur to activate the automation.
 
-      At least one of the selected triggers must occur to activate the automation.
-
-   ***All:***
-
-      All of the selected triggers must occur simultaneously to activate the automation.
+   ***All:*** All of the selected triggers must occur simultaneously to activate the automation.
 
 ![Pulse-automation-template - Condition](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/843795af-0972-490b-b078-cf69fc837eb1)
 
@@ -219,61 +201,37 @@ How many automation instances are using the template? The number in brackets ind
 
    Determines how the selected triggers are evaluated. Choose the sender of the notification from the following options:
 
-   **Course Teacher:**
+   **Course Teacher:** The notification will be sent from the course teacher (the first one assigned if there are several). If the user is not in any group, it falls back to the site support contact. Note that this is determined by capability, not by an actual role.
 
-      The notification will be sent from the course teacher (the first one assigned if there are several). If the user is not in any group, it falls back to the site support contact. Note that this is determined by capability, not by an actual role.
+   **Group Teacher:** The notification will be sent from the non-editing teacher who is a member of the same group as the user (the first one assigned if there are several). If there's no non-editing teacher in the group, it falls back to the course teacher. Note that this is determined by capability, not by an actual role.
 
-   **Group Teacher:**
+   **Tenant Role (Workplace Feature):** The notification will be sent from the user assigned to the specified role in the tenant (the first one assigned if there are several). If there's no user with the selected role, it falls back to the site support contact. Note that this is determined by capability, not by an actual role.
 
-      The notification will be sent from the non-editing teacher who is a member of the same group as the user (the first one assigned if there are several). If there's no non-editing teacher in the group, it falls back to the course teacher. Note that this is determined by capability, not by an actual role.
+   **Custom:** If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
 
-   **Tenant Role (Workplace Feature):**
-
-      The notification will be sent from the user assigned to the specified role in the tenant (the first one assigned if there are several). If there's no user with the selected role, it falls back to the site support contact. Note that this is determined by capability, not by an actual role.
-
-   **Custom:**
-
-      If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
-
-   ***Sender email:***
-
-      You can enter a specific email address to be used as the sender.
+   ***Sender email:*** You can enter a specific email address to be used as the sender.
 
 2. **Schedule**
 
    This scheduling allows you to control when the notification is delivered to its intended recipients. Choose the interval for sending notifications:
 
-   **Once:**
+   **Once:** Send the notification only one time.
 
-      Send the notification only one time.
+   **Daily:** Send the notification every day at the time selected below.
 
-   **Daily:**
+   **Weekly:** Send the notification every week on the day of the week and time of day selected below.
 
-      Send the notification every day at the time selected below.
-
-   **Weekly:**
-
-      Send the notification every week on the day of the week and time of day selected below.
-
-   **Monthly:**
-
-      Send the notification every month on the day of the month and time of day selected below.
+   **Monthly:** Send the notification every month on the day of the month and time of day selected below.
 
 3. **Delay**
 
    A notification that is postponed for a specific period before it is sent to the recipient. Choose the delay option for sending notifications.
 
-   **None:**
+   **None:** Send notifications immediately upon the condition being met, considering the schedule limitations (e.g., weekday or time of day).
 
-      Send notifications immediately upon the condition being met, considering the schedule limitations (e.g., weekday or time of day).
+   **Before X Days/Hours:** Send the notification a specified number of days/hours before the condition is met. Note that this is only possible for timed events, e.g., appointment sessions.
 
-   **Before X Days/Hours:**
-
-      Send the notification a specified number of days/hours before the condition is met. Note that this is only possible for timed events, e.g., appointment sessions.
-
-   **After X Days/Hours:**
-
-      Send the notification a specified number of days/hours after the condition is met. This is possible for all conditions.
+   **After X Days/Hours:** Send the notification a specified number of days/hours after the condition is met. This is possible for all conditions.
 
 4. **Limit Number of Notifications**
 
@@ -407,13 +365,9 @@ Clicking on this delete icon will remove the specific automation instances from 
 
     This option is for enabling or disabling the template.
 
-     ***Enabled:***
+     ***Enabled:*** Allows instances of this template to be created and overrides the option, even if the automation template is enabled or disabled.
 
-      Allows instances of this template to be created and overrides the option, even if the automation template is enabled or disabled.
-
-     ***Disabled:***
-
-      Disables the automation instances, regardless of whether the automation template is enabled or disabled.
+     ***Disabled:*** Disables the automation instances, regardless of whether the automation template is enabled or disabled.
 
      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'status' in the instance; otherwise, the automation templates option of the 'status' will be applied.`*
 
@@ -438,13 +392,9 @@ Clicking on this delete icon will remove the specific automation instances from 
 
    Choose the operator that determines how the selected triggers are evaluated:
 
-   ***Any:***
+   ***Any:*** At least one of the selected triggers must occur to activate the automation.
 
-      At least one of the selected triggers must occur to activate the automation.
-
-   ***All:***
-
-      All of the selected triggers must occur simultaneously to activate the automation.
+   ***All:*** All of the selected triggers must occur simultaneously to activate the automation.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Trigger operator' in the instance; otherwise, the automation templates of the 'Trigger Operator' option will be applied.`*
 
@@ -452,17 +402,11 @@ Clicking on this delete icon will remove the specific automation instances from 
 
    This automation will be triggered when an activity within the course is marked as completed. You will need to specify the activity within the automation instance. The options for activity completion include:
 
-   **Disabled:**
+   **Disabled:** Activity completion condition is disabled.
 
-      Activity completion condition is disabled.
+   **All:** Activity completion condition applies to all enrolled users. Enabling this option will make the 'Select Activities' option visible.
 
-   **All:**
-
-      Activity completion condition applies to all enrolled users. Enabling this option will make the 'Select Activities' option visible.
-
-   **Upcoming:**
-
-      Activity completion condition only applies to future enrollments. Enabling this option will make the 'Select Activities' option visible.
+   **Upcoming:** Activity completion condition only applies to future enrollments. Enabling this option will make the 'Select Activities' option visible.
 
    *`'Select Activities: This setting allows you to choose from all available activities within your course that have completion configured. This selection determines which specific activities will trigger the automation when their completion conditions are met.`*
 
@@ -470,33 +414,21 @@ Clicking on this delete icon will remove the specific automation instances from 
 
    This automation will be triggered when a user is enrolled in the course where this instance is located.
 
-   ***Disabled:***
+   ***Disabled:*** Enrolment condition is disabled.
 
-      Enrolment condition is disabled.
+   ***All:*** Enrolment condition applies to all enrolments.
 
-   ***All:***
-
-      Enrolment condition applies to all enrolments.
-
-   ***Upcoming:***
-
-      Enrolment condition only applies to future enrolments.
+   ***Upcoming:*** Enrolment condition only applies to future enrolments.
 
 4. **Session Booking**
 
    This automation will be triggered when a session module is booked within the course. This trigger is only available within the course and should be selected within the automation instance. The options for session triggers include:
 
-   ***Disabled:***
+   ***Disabled:*** Session trigger is disabled.
 
-      Session trigger is disabled.
+   ***All:*** Session trigger applies to all enrolled users. Enabling this option will make the 'Session module' option visible.
 
-   ***All:***
-
-      Session trigger applies to all enrolled users. Enabling this option will make the 'Session module' option visible.
-
-   ***Upcoming:***
-
-      Session trigger only applies to future enrollments. Enabling this option will make the 'Session module' option visible.
+   ***Upcoming:*** Session trigger only applies to future enrollments. Enabling this option will make the 'Session module' option visible.
 
    *`Session module: This setting allows you to choose the session module that will be associated with a session booking condition.`*
 
@@ -504,17 +436,11 @@ Clicking on this delete icon will remove the specific automation instances from 
 
    This automation will be triggered when a user belongs to one of the selected cohorts. The options for cohort membership include:
 
-   ***Disabled:***
+   ***Disabled:*** Cohort membership condition is disabled.
 
-      Cohort membership condition is disabled.
+   ***All:*** Cohort membership condition applies to all enrolled users. Enabling this option will make the 'Cohort' option visible.
 
-   ***All:***
-
-      Cohort membership condition applies to all enrolled users. Enabling this option will make the 'Cohort' option visible.
-
-   ***Upcoming:***
-
-      Cohort membership condition only applies to future enrollments. Enabling this option will make the 'Cohort' option visible.
+   ***Upcoming:*** Cohort membership condition only applies to future enrollments. Enabling this option will make the 'Cohort' option visible.
 
    *`Cohorts: This setting allows you to choose the cohorts. This selection determines which specific cohorts will trigger the automation when the users are assign on the cohorts.`*
 
@@ -522,17 +448,11 @@ Clicking on this delete icon will remove the specific automation instances from 
 
    This automation will be triggered when the course is marked as completed, where this instance is used. The options for course completion include:
 
-   **Disabled:**
+   **Disabled:** Course completion condition is disabled.
 
-      Course completion condition is disabled.
+   **All:** Course completion condition applies to all enrolled users.
 
-   **All:**
-
-      Course completion condition applies to all enrolled users.
-
-   **Upcoming:**
-
-      Course completion condition only applies to future enrollments.
+   **Upcoming:** Course completion condition only applies to future enrollments.
 
 ![Pulse-automation-instances - Condition](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/00f33374-2235-495d-93c9-faed24a46aa7)
 
@@ -545,25 +465,15 @@ Clicking on this delete icon will remove the specific automation instances from 
 
    Choose the sender of the notification from the following options:
 
-   **Course Teacher:**
+   **Course Teacher:** The notification will be sent from the course teacher (the first one assigned if there are several). If the user is not in any group, it falls back to the site support contact. Note that this is determined by capability, not by an actual role.
 
-      The notification will be sent from the course teacher (the first one assigned if there are several). If the user is not in any group, it falls back to the site support contact. Note that this is determined by capability, not by an actual role.
+   **Group Teacher:** The notification will be sent from the non-editing teacher who is a member of the same group as the user (the first one assigned if there are several). If there's no non-editing teacher in the group, it falls back to the course teacher. Note that this is determined by capability, not by an actual role.
 
-   **Group Teacher:**
+   **Tenant Role (Workplace Feature):** The notification will be sent from the user assigned to the specified role in the tenant (the first one assigned if there are several). If there's no user with the selected role, it falls back to the site support contact. Note that this is determined by capability, not by an actual role.
 
-      The notification will be sent from the non-editing teacher who is a member of the same group as the user (the first one assigned if there are several). If there's no non-editing teacher in the group, it falls back to the course teacher. Note that this is determined by capability, not by an actual role.
+   **Custom:** If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
 
-   **Tenant Role (Workplace Feature):**
-
-      The notification will be sent from the user assigned to the specified role in the tenant (the first one assigned if there are several). If there's no user with the selected role, it falls back to the site support contact. Note that this is determined by capability, not by an actual role.
-
-   **Custom:**
-
-      If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
-
-   ***Sender email:***
-
-      You can enter a specific email address to be used as the sender.
+   ***Sender email:*** You can enter a specific email address to be used as the sender.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'sender' option in the instance; otherwise, the automation templates of the 'sender' option will be applied.`*
 
@@ -573,21 +483,13 @@ Clicking on this delete icon will remove the specific automation instances from 
 
    Choose the interval for sending notifications:
 
-   **Once:**
+   **Once:** Send the notification only one time.
 
-      Send the notification only one time.
+   **Daily:** Send the notification every day at the time selected below.
 
-   **Daily:**
+   **Weekly:** Send the notification every week on the day of the week and time of day selected below.
 
-      Send the notification every day at the time selected below.
-
-   **Weekly:**
-
-      Send the notification every week on the day of the week and time of day selected below.
-
-   **Monthly:**
-
-      Send the notification every month on the day of the month and time of day selected below.
+   **Monthly:** Send the notification every month on the day of the month and time of day selected below.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Schedule' in the instance; otherwise, the automation templates option of the 'Schedule' will be applied.`*
 
@@ -598,17 +500,11 @@ Clicking on this delete icon will remove the specific automation instances from 
 
    Choose the delay option for sending notifications.
 
-   **None:**
+   **None:** Send notifications immediately upon the condition being met, considering the schedule limitations (e.g., weekday or time of day).
 
-      Send notifications immediately upon the condition being met, considering the schedule limitations (e.g., weekday or time of day).
+   **Before X Days/Hours:** Send the notification a specified number of days/hours before the condition is met. Note that this is only possible for timed events, e.g., appointment sessions.
 
-   **Before X Days/Hours:**
-
-      Send the notification a specified number of days/hours before the condition is met. Note that this is only possible for timed events, e.g., appointment sessions.
-
-   **After X Days/Hours:**
-
-      Send the notification a specified number of days/hours after the condition is met. This is possible for all conditions.
+   **After X Days/Hours:** Send the notification a specified number of days/hours after the condition is met. This is possible for all conditions.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Delay' in the instance; otherwise, the automation templates option of the 'Delay' will be applied.`*
 
@@ -680,13 +576,9 @@ Clicking on this delete icon will remove the specific automation instances from 
 
       Choose the type of content to be added below the Dynamic content:
 
-      **Description:**
+      **Description**: If this option is selected, the description of the chosen activity will be included in the body of the notification.
 
-      If this option is selected, the description of the chosen activity will be included in the body of the notification.
-
-      **Content:**
-
-      If this option is chosen, the content of the selected activity will be included in the notification body.
+      **Content**: If this option is chosen, the content of the selected activity will be included in the notification body.
 
 14. **Content Length**
 
@@ -694,17 +586,11 @@ Clicking on this delete icon will remove the specific automation instances from 
 
       Choose the content length to include in the notification
 
-      **Teaser:**
+      **Teaser**: If chosen, only the first paragraph will be used, followed by a 'Read More' link.
 
-      If chosen, only the first paragraph will be used, followed by a 'Read More' link.
+      **Full, Linked**: If 'Full, Linked' is selected, the entire content shall be used with a link to the content provided after it.
 
-      **Full, Linked:**
-
-      If 'Full, Linked' is selected, the entire content shall be used with a link to the content provided after it.
-
-      **Full, Not Linked:**
-
-      If 'Full, Not Linked' is selected, the entire content shall be used without a link to the content afterward.
+      **Full, Not Linked**: If 'Full, Not Linked' is selected, the entire content shall be used without a link to the content afterward.
 
 15. ***Chapters***
 
@@ -723,4 +609,5 @@ Clicking on this delete icon will remove the specific automation instances from 
       Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
 
 ![Pulse-automation-instances - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/e16ca2ac-c191-49cb-8c90-3089e1f852e3)
+
 
