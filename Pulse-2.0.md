@@ -129,59 +129,59 @@ How many automation instances are using the template? The number in brackets ind
 
 ![Pulse-automation-instances](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/3bc322af-a13f-489c-8699-187bce4d1097)
 
-**Select box**
+***Select box***
 
 You can choose an automation template from the following list to create an automation instance.
 
-**Add Automation Instances**
+***Add Automation Instances***
 
 The 'Add automation instances' button that allows you to create automation instances in the selected automation template.
 
-**Manage templates**
+***Manage templates***
 
 The 'Manage Templates' button redirects you to the Manage Automation Templates listing page.
 
-**Sort**
+***Sort***
 
 It provides users with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Preferences'.
 
-**Circle with Icon**
+***Circle with Icon***
 
 The icon represents the enabled actions in the automation template instances. The following actions are available: 'Notification,' 'Assignment,' 'Membership,' and 'Skills'.
 
-**Instances Title Name**
+***Instances Title Name***
 
 The title of the automation instances should provide a generic explanation of its purpose.
 
-**Pencil icon**
+***Pencil icon***
 
 You can edit the automation instances title by clicking on the pencil icon next to it.
 
-**Notification Pills**
+***Notification Pills***
 
 The pills provide additional important information about the automation instances. In this case, it explains that it's a notification.
 
-**Preferences**
+***Preferences***
 
 This serves as the reference for the automation instances, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
-**Cog icon**
+***Cog icon***
 
 Click on this cog icon to edit the automation instances settings.
 
-**Duplicate icon**
+***Duplicate icon***
 
 Click on this copy icon to duplicate the specific automation instances.
 
-**Calendar icon**
+***Calendar icon***
 
 Click on this Calendar icon to view the report page of the automation instances schedule. This report will display the 'Course full name', 'Message type,' 'Subject,' 'Full name,' 'Time created,' 'Scheduled time,' 'Status,' and you can also 'Download table data.'
 
-**Eye icon**
+***Eye icon***
 
 Use this toggle to enable or disable the automation instance locally. This will override the template's status. For example, even if the template is turned off, it can still be enabled here.
 
-**Delete icon**
+***Delete icon***
 
 Clicking on this delete icon will remove the specific automation instances from the automation template.
 
