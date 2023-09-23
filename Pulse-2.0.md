@@ -314,15 +314,15 @@ Choose the course categories where this template should be available. Select one
 
 10. **Static Content**
 
-The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
+   The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
 
 11. **Footer Content**
 
-The context of notifications refers to the information and elements placed at the bottom of a notification message.
+   The context of notifications refers to the information and elements placed at the bottom of a notification message.
 
 12. **Preview**
 
-Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
+   Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
 
 ![Pulse-automation-template - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/b46142ed-a4f5-445a-b2ef-98691cb3bcfd)
 
