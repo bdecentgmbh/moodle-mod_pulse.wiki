@@ -383,13 +383,13 @@ Any changes made to the automation template will impact all instances where the 
 
 4. **Status**
 
-  This option is for enabling or disabling the template.
+    This option is for enabling or disabling the template.
 
-   ***Enabled:*** Allows instances of this template to be created and overrides the option, even if the automation template is enabled or disabled.
+     ***Enabled:*** Allows instances of this template to be created and overrides the option, even if the automation template is enabled or disabled.
 
-   ***Disabled:*** Disables the automation instances, regardless of whether the automation template is enabled or disabled.
+     ***Disabled:*** Disables the automation instances, regardless of whether the automation template is enabled or disabled.
 
-   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'status' in the instance; otherwise, the automation templates option of the 'status' will be applied.`*
+     *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'status' in the instance; otherwise, the automation templates option of the 'status' will be applied.`*
 
 5. **Tags**
 
