@@ -337,7 +337,7 @@ Automation templates can function in different ways based on their configuration
 
    The context of email notifications refers to the information and elements displayed at the top of an email message before the main body of the email. This field supports filters and placeholders.
 
-10. **Static Content**
+0. **Static Content**
 
    The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
 
