@@ -339,7 +339,7 @@ Automation templates can function in different ways based on their configuration
 
 10. **Static Content**
 
-   The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
+      The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
 
 11. **Footer Content**
 
