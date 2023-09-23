@@ -44,11 +44,11 @@ The new Pulse architecture comprises the following key components:
 
 **Detailed log**
 
-      Display a detailed log for a scheduled task, but only use it for troubleshooting purposes and disable it on a production site.
+   Display a detailed log for a scheduled task, but only use it for troubleshooting purposes and disable it on a production site.
 
 **Number of schedule count**
 
-      This setting allows you to control how many scheduled task notifications are sent during each cron run. By specifying a numerical value, you can regulate the rate at which system administrators receive notifications regarding the completion or status of scheduled tasks.
+   This setting allows you to control how many scheduled task notifications are sent during each cron run. By specifying a numerical value, you can regulate the rate at which system administrators receive notifications regarding the completion or status of scheduled tasks.
 
 
 ![Pulse-general-setting](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/fe81d840-4fb0-4c7f-a605-c09d8e7a3853)
@@ -75,51 +75,51 @@ Automation templates can function in different ways based on their configuration
 
 ***Create New Template***
 
-      The 'Create new template' button that allow you to create custom templates for Automation templates.
+   The 'Create new template' button that allow you to create custom templates for Automation templates.
 
 ***Sort***
 
-      It provides users with the ability to arrange and display a list of automation templates in a Alphabetic order by the 'Preferences'.
+   It provides users with the ability to arrange and display a list of automation templates in a Alphabetic order by the 'Preferences'.
 
 ***Filter***
 
-      It enables to filter and display a list of templates based on predefined categories.
+   It enables to filter and display a list of templates based on predefined categories.
 
 ***Circle with Icon***
 
-      The icon represents the enabled actions in the automation template. The following actions are available: 'Notification,' 'Assignment,' 'Membership,' and 'Skills'.
+   The icon represents the enabled actions in the automation template. The following actions are available: 'Notification,' 'Assignment,' 'Membership,' and 'Skills'.
 
 ***Template Title Name***
 
-      The title of the automation template should provide a generic explanation of its purpose.
+   The title of the automation template should provide a generic explanation of its purpose.
 
 ***Pencil icon***
 
-      You can edit the template title by clicking on the pencil icon next to it.
+   You can edit the template title by clicking on the pencil icon next to it.
 
 ***Notification Pills***
 
-      The pills provide additional important information about the automation template. In this case, it explains that it's a notification
+   The pills provide additional important information about the automation template. In this case, it explains that it's a notification
 
 ***Preferences***
 
-      This serves as the reference for the template, providing a unique identifier. It will be part of the unique identifier for the automation instance.
+   This serves as the reference for the template, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
 ***Cog icon***
 
-      Click on this icon to edit the template.
+   Click on this icon to edit the template.
 
 ***Eye icon***
 
-      Click on this icon to toggle the visibility of a template. A template that is not visible will be hidden in courses. Existing automation instances will still be available, but new ones cannot be added anymore.
+   Click on this icon to toggle the visibility of a template. A template that is not visible will be hidden in courses. Existing automation instances will still be available, but new ones cannot be added anymore.
 
 ***Toggle Button***
 
-      Use this toggle to enable or disable a template. When a template is disabled, it also disables all automation instances unless they are locally enabled using an override.
+   Use this toggle to enable or disable a template. When a template is disabled, it also disables all automation instances unless they are locally enabled using an override.
 
 ***Number of Automation template instances Badge***
 
-      How many automation instances are using the template? The number in brackets indicates the number of disabled instances.
+   How many automation instances are using the template? The number in brackets indicates the number of disabled instances.
 
 # Manage Automation instances lists
 
@@ -127,78 +127,78 @@ Automation templates can function in different ways based on their configuration
 
 **Select box**
 
-      You can choose an automation template from the following list to create an automation instance.
+   You can choose an automation template from the following list to create an automation instance.
 
 **Add Automation Instances**
 
-      The 'Add automation instances' button that allows you to create automation instances in the selected automation template.
+   The 'Add automation instances' button that allows you to create automation instances in the selected automation template.
 
 **Manage templates**
 
-      The 'Manage Templates' button redirects you to the Manage Automation Templates listing page.
+   The 'Manage Templates' button redirects you to the Manage Automation Templates listing page.
 
 **Sort**
 
-      It provides users with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Preferences'.
+   It provides users with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Preferences'.
 
 **Circle with Icon**
 
-      The icon represents the enabled actions in the automation template instances. The following actions are available: 'Notification,' 'Assignment,' 'Membership,' and 'Skills'.
+   The icon represents the enabled actions in the automation template instances. The following actions are available: 'Notification,' 'Assignment,' 'Membership,' and 'Skills'.
 
 **Instances Title Name**
 
-      The title of the automation instances should provide a generic explanation of its purpose.
+   The title of the automation instances should provide a generic explanation of its purpose.
 
 **Pencil icon**
 
-      You can edit the automation instances title by clicking on the pencil icon next to it.
+   You can edit the automation instances title by clicking on the pencil icon next to it.
 
 **Notification Pills**
 
-      The pills provide additional important information about the automation instances. In this case, it explains that it's a notification.
+   The pills provide additional important information about the automation instances. In this case, it explains that it's a notification.
 
 **Preferences**
 
-      This serves as the reference for the automation instances, providing a unique identifier. It will be part of the unique identifier for the automation instance.
+   This serves as the reference for the automation instances, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
 **Cog icon**
 
-      Click on this cog icon to edit the automation instances settings.
+   Click on this cog icon to edit the automation instances settings.
 
 **Duplicate icon**
 
-      Click on this copy icon to duplicate the specific automation instances.
+   Click on this copy icon to duplicate the specific automation instances.
 
 **Calendar icon**
 
-      Click on this Calendar icon to view the report page of the automation instances schedule. This report will display the 'Course full name', 'Message type,' 'Subject,' 'Full name,' 'Time created,' 'Scheduled time,' 'Status,' and you can also 'Download table data.'
+   Click on this Calendar icon to view the report page of the automation instances schedule. This report will display the 'Course full name', 'Message type,' 'Subject,' 'Full name,' 'Time created,' 'Scheduled time,' 'Status,' and you can also 'Download table data.'
 
 **Eye icon**
 
-      Use this toggle to enable or disable the automation instance locally. This will override the template's status. For example, even if the template is turned off, it can still be enabled here.
+   Use this toggle to enable or disable the automation instance locally. This will override the template's status. For example, even if the template is turned off, it can still be enabled here.
 
 **Delete icon**
 
-      Clicking on this delete icon will remove the specific automation instances from the automation template.
+   Clicking on this delete icon will remove the specific automation instances from the automation template.
 
 
 # General settings
 
 1. **Title**
-      Provide a title for this automation template. This title is for administrative purposes and helps in identifying the template.
+   Provide a title for this automation template. This title is for administrative purposes and helps in identifying the template.
 
 2. **Reference**
-      Assign a reference to this automation template. This identifier is also for administrative purposes and assists in uniquely identifying the template.
+   Assign a reference to this automation template. This identifier is also for administrative purposes and assists in uniquely identifying the template.
 
 3. **Visibility**
 
-      This option allows you to show or hide the automation template on the Automation Templates list.
+   This option allows you to show or hide the automation template on the Automation Templates list.
 
    ***Note:*** If hidden, users won't be able to create new instances based on this template, but existing instances will still be available.
 
 4. **Internal Notes**
 
-      Include any internal notes or information related to this automation template that will be visible on this template.
+   Include any internal notes or information related to this automation template that will be visible on this template.
 
 5. **Status**
 
@@ -214,11 +214,11 @@ Automation templates can function in different ways based on their configuration
 
 7. **Available for tenants**
 
-      Specify for which Moodle Workplace tenants this template should be available. Select one or more tenants to make the template accessible to specific groups.
+   Specify for which Moodle Workplace tenants this template should be available. Select one or more tenants to make the template accessible to specific groups.
 
 8. **Available in Course Categories**
 
-      Choose the course categories where this template should be available. Select one or more categories to determine where users can create instances based on this template.
+   Choose the course categories where this template should be available. Select one or more categories to determine where users can create instances based on this template.
 
 ![Pulse-automation-template - Edit settings](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/d4220218-02f2-4069-ace5-bcf05953250c)
 
@@ -264,7 +264,7 @@ Automation templates can function in different ways based on their configuration
 
    **Custom:** If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
 
-      ***Sender email:*** You can enter a specific email address to be used as the sender.
+   ***Sender email:*** You can enter a specific email address to be used as the sender.
 
 2. **Schedule**
 
@@ -314,15 +314,15 @@ Automation templates can function in different ways based on their configuration
 
 10. **Static Content**
 
-      The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
+   The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
 
 11. **Footer Content**
 
-      The context of notifications refers to the information and elements placed at the bottom of a notification message.
+   The context of notifications refers to the information and elements placed at the bottom of a notification message.
 
 12. **Preview**
 
-      Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
+   Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
 
 ![Pulse-automation-template - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/b46142ed-a4f5-445a-b2ef-98691cb3bcfd)
 
@@ -468,7 +468,7 @@ Any changes made to the automation template will impact all instances where the 
 
    **Custom:** If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
 
-      ***Sender email:*** You can enter a specific email address to be used as the sender.
+   ***Sender email:*** You can enter a specific email address to be used as the sender.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'sender' option in the instance; otherwise, the automation templates of the 'sender' option will be applied.`*
 
@@ -541,68 +541,66 @@ Any changes made to the automation template will impact all instances where the 
 
 10. **Static Content**
 
-      The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
+   The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
 
-      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Static Content' in the instance; otherwise, the automation templates option of the 'Static Content' will be applied.`*
+   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Static Content' in the instance; otherwise, the automation templates option of the 'Static Content' will be applied.`*
 
 11. **Dynamic Content**
 
-      Select an activity within the course to add content below the static content. This is only available in the automation instance within the course.
+   Select an activity within the course to add content below the static content. This is only available in the automation instance within the course.
 
-      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Dynamic Content' in the instance; otherwise, the automation templates option of the 'Dynamic Content' will be applied.`*
+   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Dynamic Content' in the instance; otherwise, the automation templates option of the 'Dynamic Content' will be applied.`*
 
-      Choose the option on the Dynamic content:
+   Choose the option on the Dynamic content:
 
-      **None:**
+   **None:**
 
-      This option will disable the Dynamic content of the notification on the automation instances.
+   This option will disable the Dynamic content of the notification on the automation instances.
 
-      ***Page:***
+   ***Page:***
 
-      When you select the 'Page' activity option in Dynamic content, the 'Content Type' and 'Content Length' options will become visible.
+   When you select the 'Page' activity option in Dynamic content, the 'Content Type' and 'Content Length' options will become visible.
 
-      ***Book:***
+   ***Book:***
 
-      When you select the 'Book' activity option in Dynamic content, the 'Content Type' and 'Content Length' and 'Chapters' options will become visible.
+   When you select the 'Book' activity option in Dynamic content, the 'Content Type' and 'Content Length' and 'Chapters' options will become visible.
 
 12. **Content Type**
 
-      Refers to the format of the content being used that helps to describe the type of data or information contained within a resource. Please note that this feature supports specific mod types, such as Page and Book.
+   Refers to the format of the content being used that helps to describe the type of data or information contained within a resource. Please note that this feature supports specific mod types, such as Page and Book.
 
-      Choose the type of content to be added below the Dynamic content:
+   Choose the type of content to be added below the Dynamic content:
 
-      **Description**: If this option is selected, the description of the chosen activity will be included in the body of the notification.
+   **Description**: If this option is selected, the description of the chosen activity will be included in the body of the notification.
 
-      **Content**: If this option is chosen, the content of the selected activity will be included in the notification body.
+   **Content**: If this option is chosen, the content of the selected activity will be included in the notification body.
 
 14. **Content Length**
 
-      Refers to the size or extent of a piece of content.
+   Refers to the size or extent of a piece of content.
 
-      Choose the content length to include in the notification
+   Choose the content length to include in the notification
 
-      **Teaser**: If chosen, only the first paragraph will be used, followed by a 'Read More' link.
+   **Teaser**: If chosen, only the first paragraph will be used, followed by a 'Read More' link.
 
-      **Full, Linked**: If 'Full, Linked' is selected, the entire content shall be used with a link to the content provided after it.
+   **Full, Linked**: If 'Full, Linked' is selected, the entire content shall be used with a link to the content provided after it.
 
-      **Full, Not Linked**: If 'Full, Not Linked' is selected, the entire content shall be used without a link to the content afterward.
+   **Full, Not Linked**: If 'Full, Not Linked' is selected, the entire content shall be used without a link to the content afterward.
 
 15. ***Chapters***
 
-      Refer to the divisions or sections within a book that help organize and structure the content.
+   Refer to the divisions or sections within a book that help organize and structure the content.
 
-      Select which chapters of the chosen activity will be included in the notification body. To view the chapter content, select the specific chapter using the 'Chapters' option and the content using the 'Content' option for the 'Book' activity.
+   Select which chapters of the chosen activity will be included in the notification body. To view the chapter content, select the specific chapter using the 'Chapters' option and the content using the 'Content' option for the 'Book' activity.
 
 15. **Footer Content**
 
-      The context of notifications refers to the information and elements placed at the bottom of a notification message. This field supports filters and placeholders.
+   The context of notifications refers to the information and elements placed at the bottom of a notification message. This field supports filters and placeholders.
 
-      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Footer Content' in the instance; otherwise, the automation templates option of the 'Footer Content' will be applied.`*
+   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Footer Content' in the instance; otherwise, the automation templates option of the 'Footer Content' will be applied.`*
 
 16. **Preview**
 
-      Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
+   Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
 
 ![Pulse-automation-instances - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/e16ca2ac-c191-49cb-8c90-3089e1f852e3)
-
-
