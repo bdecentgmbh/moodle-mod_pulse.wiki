@@ -470,7 +470,7 @@ Any changes made to the automation template will impact all instances where the 
 
    **Custom:** If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
 
-***Sender email:*** You can enter a specific email address to be used as the sender.
+   ***Sender email:*** You can enter a specific email address to be used as the sender.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'sender' option in the instance; otherwise, the automation templates of the 'sender' option will be applied.`*
 
