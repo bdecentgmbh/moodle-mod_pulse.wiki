@@ -28,16 +28,20 @@ Based on our own experience with Pulse in various projects, as well as input fro
 
 The new Pulse architecture comprises the following key components:
 
-1. Automation Templates:
+1. **Automation Templates:**
+
    These are globally managed by users with the appropriate capabilities.
 
-2. Automation Instances:
+2. **Automation Instances:**
+
    These instances are created based on automation templates and are kept in sync with the automation template. They offer the option to override specific settings per instance.
 
-3. Automation Conditions:
+3. **Automation Conditions:**
+
    Conditions trigger the automation and rely on events and/or completion. They are built in a modular way.
 
-4. Automation Actions:
+4. **Automation Actions:**
+
    These represent the outcomes of the automation, determining what actually happens. They are built in a modular way, with the initial scope primarily focusing on notifications.
 
 # Pulse - General settings
