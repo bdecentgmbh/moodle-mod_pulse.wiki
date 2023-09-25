@@ -253,7 +253,7 @@ How many automation instances are using the template? The number in brackets ind
 
 10. **Static Content**
 
-      The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
+      Static contents are placed in the second part of the notification content, Static content also supports filters and placeholders.
 
 11. **Footer Content**
 
