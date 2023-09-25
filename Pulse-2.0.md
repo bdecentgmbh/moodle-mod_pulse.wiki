@@ -44,7 +44,6 @@ The new Pulse architecture comprises the following key components:
 
 # Pulse - General settings
 
-
 **Number of schedule count**
 
 This setting allows you to control how many scheduled task notifications are sent during each cron run. By specifying a numerical value, you can regulate the rate at which system administrators receive notifications regarding the completion or status of scheduled tasks.
