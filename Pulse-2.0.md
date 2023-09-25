@@ -44,9 +44,6 @@ The new Pulse architecture comprises the following key components:
 
 # Pulse - General settings
 
-**Detailed log**
-
-Display a detailed log for a scheduled task, but only use it for troubleshooting purposes and disable it on a production site.
 
 **Number of schedule count**
 
