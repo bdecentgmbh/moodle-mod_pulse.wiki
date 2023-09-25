@@ -97,7 +97,7 @@ The 'Bell' icon represents the actions enabled for notifications in the automati
 
 The title of the automation template should provide a generic explanation of its purpose.
 
-***Edit Template Title***
+***Edit Title***
 
 You can edit the template title by clicking on the pencil icon next to the template title.
 
@@ -109,7 +109,7 @@ The pills provide additional important information about the automation template
 
 This serves as the reference for the template, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
-***Edit Template Settings***
+***Edit Settings***
 
 Click on this 'Cog' icon to edit the template.
 
@@ -308,7 +308,7 @@ The 'Bell' icon represents the enabled actions in the automation template instan
 
 The title of the automation instances should provide a generic explanation of its purpose.
 
-***Edit Instance Title***
+***Edit Title***
 
 You can edit the automation instances title by clicking on the pencil icon next to Instances title.
 
@@ -320,7 +320,7 @@ The pills provide additional important information about the automation instance
 
 This serves as the reference for the automation instances, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
-***Edit Instances settings***
+***Edit settings***
 
 Click on this cog icon to edit the automation instances settings.
 
