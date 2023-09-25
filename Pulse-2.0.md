@@ -8,8 +8,6 @@ While this approach is highly flexible, it may not be immediately intuitive as i
 
 To address these issues, we aim to revamp the architecture of Pulse for the next version. Our goals include improving scalability, enhancing robustness, and simplifying usability. We discuss our general goals, followed by requirements and implementation notes. We then introduce the concept of automation templates, which can be used to create automation instances in courses.
 
-Finally, we specify the requirements for a report source for Moodle's custom report builder, which will be used for a notification queue.
-
 ## Goals
 
 Based on our own experience with Pulse in various projects, as well as input from customers and partners, we aim to achieve the following goals with Pulse 2.0:
