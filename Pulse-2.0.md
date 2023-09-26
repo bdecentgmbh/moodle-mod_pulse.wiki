@@ -1,6 +1,6 @@
 # About Pulse - 2.0
 
-
+Pulse streamlines and automates processes within the system based on predefined conditions or events. When these conditions are met, such as a student completing an assignment or an important announcement being made, Pulse takes immediate action by sending notifications to the relevant users. This functionality not only simplifies and expedites communication but also enhances user engagement and overall efficiency within the system. Pulse's ability to automate notifications can greatly improve the user experience and reduce the manual effort required for managing and disseminating important information.
 
 
 ## Architecture
@@ -64,7 +64,7 @@ It provides users with the ability to arrange and display a list of automation t
 
 It enables to filter and display a list of templates based on predefined categories.
 
-***Templates icon***
+***Template icon***
 
 The 'Bell' icon represents the actions enabled for notifications in the automation template. The available actions include 'Notification,' 'Assignment,' 'Membership,' and 'Skills.'
 
@@ -275,7 +275,7 @@ The 'Manage Templates' button redirects you to the Manage Automation Templates l
 
 It provides users with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Reference'.
 
-***Templates icon***
+***Template icon***
 
 The 'Bell' icon represents the enabled actions in the automation template instances. The following actions are available: 'Notification,' 'Assignment,' 'Membership,' and 'Skills'.
 
