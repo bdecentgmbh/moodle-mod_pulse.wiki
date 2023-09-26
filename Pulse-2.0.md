@@ -291,7 +291,7 @@ The 'Manage Templates' button redirects you to the Manage Automation Templates l
 
 It provides with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Reference'.
 
-***Template icon***
+***Instance icon***
 
 The 'Bell' icon represents the actions enabled for notifications in the automation template instance. The available actions include 'Notification,' 'Assignment,' 'Membership,' and 'Skills.'
 
