@@ -13,22 +13,22 @@ The new Pulse architecture comprises the following key components:
 
 2. **Automation Instances:**
 
-   These instances are created based on automation templates and are kept in sync with the automation template. They offer the option to override specific settings per instance.
+   These instances are generated in accordance with automation templates and are maintained in synchronization with their respective templates. They provide the flexibility to override specific settings on a per-instance basis.
 
 3. **Automation Conditions:**
 
-   Conditions trigger the automation and rely on events or completion. They are built in a modular way.
+   Conditions serve as triggers for automation and depend on events or task completions. They are constructed in a modular fashion for enhanced flexibility.
 
 4. **Automation Actions:**
 
-   These represent the outcomes of the automation, determining what actually happens. They are built in a modular way, with the initial scope primarily focusing on notifications.
+   These actions embody the results of the automation process, defining the actual events that occur. They are constructed in a modular fashion, with the initial priority centered primarily on notifications.
+
 
 # Pulse - General settings
 
 **Number of schedule count**
 
-This setting allows you to control how many scheduled task notifications are sent during each cron run. By specifying a numerical value, you can regulate the rate at which system administrators receive notifications regarding the completion or status of scheduled tasks.
-
+This configuration option enables precise control over the quantity of scheduled task notifications dispatched during each cron execution. By specifying a numerical value, you can effectively manage the frequency at which system administrators receive notifications regarding the completion or status of scheduled tasks.
 
 ![Pulse-general-setting](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/fe81d840-4fb0-4c7f-a605-c09d8e7a3853)
 
@@ -43,11 +43,11 @@ Within the template, there is information indicating the number of instances whe
 
 # Automation templates
 
-Users with the appropriate permissions create automation templates globally, outside of courses. The template itself doesn't perform any actions; it serves as the foundation for instances.
+Users with the appropriate permissions create automation templates globally, independent of specific courses. The template itself doesn't perform any actions; it serves as the foundation for creating the instances.
 
 # Manage Automation templates lists
 
-The 'Manage Automation Templates' provides comprehensive control over your automation templates. It empowers you to create new templates, efficiently organize existing ones through sorting and category-based filtering. This presents a list of templates, each accompanied by additional options such as visibility, status, and editing capabilities for individual templates.
+The 'Manage Automation Templates' provides comprehensive control over your automation templates. It empowers you to create new templates, efficiently organize existing ones through sorting and course category-based filtering. This presents a list of templates, each accompanied by additional options such as visibility, status, and editing for individual templates.
 
 ![Pulse-automation-template-lists](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/ab734e1e-759f-4d11-928b-8c285eb44f67)
 
@@ -58,11 +58,11 @@ The 'Create new template' button that allow you to create custom templates for A
 
 ***Sort***
 
-It provides users with the ability to arrange and display a list of automation templates in a Alphabetic order by the 'Reference'.
+It provides users with the ability to arrange and display a list of automation templates in a alphabetic order by the 'Reference' parameter.
 
 ***Filter***
 
-It enables to filter and display a list of templates based on predefined categories.
+It provides the capability to filter and display a list of templates based on pre-defined categories
 
 ***Template icon***
 
@@ -74,7 +74,7 @@ The title of the automation template should provide a generic explanation of its
 
 ***Edit Title***
 
-You can edit the template title by clicking on the pencil icon next to the template title.
+To modify the template title, simply click on the pencil icon located next to the template title.
 
 ***Notification Pills***
 
@@ -86,11 +86,11 @@ This serves as the reference for the template, providing a unique identifier. It
 
 ***Edit Settings***
 
-Click on this 'Cog' icon to edit the template.
+To make changes to the template, click on the 'Cog' icon.
 
 ***Visibility***
 
-Click on the 'Eye' icon to toggle the visibility of a template. A template that is not visible will be hidden in courses. Existing automation instances will still be available, but new ones cannot be added anymore.
+To adjust the visibility of a template, simply click on the 'Eye' icon. A template set to 'Not Visible' will be concealed within courses. Existing automation instances will remain accessible, but new instances cannot be created
 
 ***Status***
 
@@ -98,7 +98,7 @@ Use this toggle to enable or disable a template. When a template is disabled, it
 
 ***Number of Automation template instances Badge***
 
-How many automation instances are using the template and the number in brackets indicates the number of disabled instances.
+The count of automation instances currently utilizing the template is displayed, with the number in brackets indicating the quantity of disabled instances.
 
 
 
@@ -106,7 +106,7 @@ How many automation instances are using the template and the number in brackets 
 
 1. **Title**
 
-   Provide a title for this automation template. This title is for administrative purposes and helps in identifying the template.
+   Provide a title for this automation template. This title is intended for administrative purposes and helps in identifying the template.
 
 2. **Reference**
 
@@ -120,7 +120,7 @@ How many automation instances are using the template and the number in brackets 
 
 4. **Internal Notes**
 
-   Include any internal notes or information related to this automation template that will be visible on this template.
+   Including any internal notes or information relevant to this automation template. These details will be visible within the template for reference.
 
 5. **Status**
 
@@ -140,7 +140,7 @@ How many automation instances are using the template and the number in brackets 
 
 8. **Available in Course Categories**
 
-   Choose the course categories to be available for the specific template. Select one or more categories to determine where users can create instances based on this template. If no categories are selected, it will be available for all categories.
+   Select the course categories to be available for the specific template. By selecting one or more categories, you can define where users have the option to create instances based on this template. In the event that no categories are selected, the template will be accessible across all categories.
 
 ![Pulse-automation-template - Edit settings](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/d4220218-02f2-4069-ace5-bcf05953250c)
 
@@ -176,27 +176,31 @@ How many automation instances are using the template and the number in brackets 
 
 1. **Sender**
 
-   Determines how the selected triggers are evaluated. Choose the sender of the notification from the following options:
+   Determines how the selected triggers are evaluated.
 
-   **Course Teacher:** The notification will be sent from the course teacher (the first one assigned if there are several). If the user is not in any group, it falls back to the site support contact.
+   Choose the sender of the notification from the following options:
 
-   *`Note that this is determined by capability, not by an actual role.`*
-
-   **Group Teacher:** The notification will be sent from the non-editing teacher who is a member of the same group as the user (the first one assigned if there are several). If there's no non-editing teacher in the group, it falls back to the course teacher.
+   **Course Teacher:** The notification will be dispatched from the course teacher, specifically the first one assigned if there are multiple course teachers. In the event that the user is not part of any group, the notification will default to the site support contact.
 
    *`Note that this is determined by capability, not by an actual role.`*
 
-   **Tenant Role (Workplace Feature):** The notification will be sent from the user assigned to the specified role in the tenant (the first one assigned if there are several). If there's no user with the selected role, it falls back to the site support contact.
+   **Group Teacher:** The notification will be dispatched by the non-editing teacher who belongs to the same group as the user, specifically the first non-editing teacher assigned if there are multiple in the group. If no non-editing teacher is present in the group, the notification will default to the course teacher.
 
    *`Note that this is determined by capability, not by an actual role.`*
 
-   **Custom:** If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
+   **Tenant Role (Workplace Feature):** The notification will be initiated by the user designated to the specified role within the tenant, with preference given to the first one assigned if there are multiple users in that role. In the absence of any user with the selected role, the notification will revert to the site support contact.
+
+   *`Note that this is determined by capability, not by an actual role.`*
+
+   **Custom:** If this option is enabled, an additional configuration for 'Sender Email' will be accessible. In this field, you have the option to specify a precise email address for use as the sender.
 
    ***Sender email:*** You can enter a specific email address to be used as the sender.
 
 2. **Schedule**
 
-   This scheduling allows you to control when the notification is delivered to its intended recipients. Choose the interval for sending notifications:
+   This scheduling allows you to control when the notification is delivered to its intended recipients.
+
+   Choose the interval for sending notifications:
 
    **Once:** Send the notification only one time.
 
@@ -212,43 +216,43 @@ How many automation instances are using the template and the number in brackets 
 
    Choose the delay option for sending notifications.
 
-   **None:** Send notifications immediately upon the condition being met, considering the schedule limitations (e.g., weekday or time of day).
+   **None:** Send notifications immediately upon the condition being met.
 
-   **Before X Days/Hours:** Send the notification a specified number of days/hours before the condition is met. Note that this is only possible for timed events, e.g., appointment sessions.
+   **Before:** The notification to be dispatched a specified number of days or hours before the condition is met. It's important to note that this feature is exclusively applicable to timed events, such as appointment sessions.
 
-   **After X Days/Hours:** Send the notification a specified number of days/hours after the condition is met. This is possible for all conditions.
+   **After:** The notification to be dispatched a specific number of days or hours after the condition has been met. This functionality is available for all types of conditions..
 
 4. **Delay duraion**
 
-   Enter the duration time for the delay in sending the notification. This duration should be specified in terms of day or hours depending upon the selected delay option.
+   The duration time for the delay in sending the notification. This duration should be specified in either days or hours, depending on the chosen delay option.
 
 5. **Limit Number of Notifications**
 
-    This limit is typically imposed to prevent users from receiving an excessive number of notifications, which could be overwhelming or spammy. Enter a number to limit the total number of notifications sent. Enter "0" for no limit. This is only relevant if the schedule is not set to "Once."
+   This limit is typically imposed to prevent users from receiving an excessive number of notifications, which could be overwhelming or spammy. Enter a number to limit the total number of notifications sent. Enter "0" for no limit. This is only relevant if the schedule is not set to "Once."
 
 6. **Recipients**
 
-   Select one or more roles that have the capability to receive notifications. By default, it's set for all graded roles, including students. Users selected here will be used in the query to determine who gets notifications.
+   The selected roles with the capability to receive notifications will be used for determining the recipients of notifications.
 
 7. **CC**
 
-   Select course context and user context roles that will receive the notification as a CC (Carbon Copy) alongside the main recipient. Course context roles determine users based on their enrollment in the course and membership in a group, while user context roles determine users based on their relationship to the recipient (assigned role in user).
+   The selected roles with the capability to receive notifications will be used as a CC (Carbon Copy) to the main recipient.
 
 8. **BCC**
 
-   Select course context and user context roles that will receive the notification as a BCC (Blind Carbon Copy) alongside the main recipient. Course context roles determine users based on their enrollment in the course and membership in a group, while user context roles determine users based on their relationship to the recipient (assigned role in user).
+   The selected roles with the capability to receive notifications will be used as a BCC (Blind Carbon Copy) to the main recipient.
 
 9. **Subject**
 
-   Refers to the title or headline that you would provide for an notification to briefly describe the content or purpose of the notification
+   Refers to the title that you would provide for an notification to briefly describe the content or purpose of the notification.
 
 10. **Header Content**
 
-   The context of email notifications refers to the information and elements displayed at the top of an email message before the main body of the email. This field supports filters and placeholders.
+   The context of email notifications encompasses the information and elements that are presented at the outset of an email message, preceding the main body of the email. This field is equipped to accommodate filters and placeholders
 
 11. **Static Content**
 
-      Static contents are placed in the second part of the notification content, Static content also supports filters and placeholders.
+      Static content is positioned in the second segment of the notification content. This static content also offers support for filters and placeholders.
 
 12. **Footer Content**
 
@@ -256,20 +260,18 @@ How many automation instances are using the template and the number in brackets 
 
 13. **Preview**
 
-      Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
+      This option displays the notification, enabling you to choose an example user for evaluating the notification's content within a modal window accessed by clicking the button.
 
 ![Pulse-automation-template - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/b46142ed-a4f5-445a-b2ef-98691cb3bcfd)
 
 
 # Automation instances
 
-Based on the available automation templates within the current course, users with appropriate permissions can create automation instances. To create an automation instance, the user must select the automation template on the "Automation" page within a course and configure the instance accordingly.
-
-For each setting within an automation instance, the value from the template is used. If the user wants to deviate from the template's value, they can locally override it by toggling the switch to "override" and making local changes to the setting.
-
-Any changes made to the automation template will impact all instances where the setting has not been locally overridden. Automation instances inherit the same settings as the underlying automation template, with a few differences and exceptions.
+Users with the requisite permissions can generate automation instances by selecting an existing template. Within each automation instance, the initial values for settings are inherited from the template. However, should a user desire to deviate from the template's values, they have the option to locally override them by activating the 'override' toggle and implementing local adjustments to the settings.
 
 # Manage Automation instances lists
+
+Automation instances can be generated within pre-existing automation templates, offering the ability to effectively oversee instance lists with sorting options. This enables comprehensive control over each instance, with additional features including editing, duplication, viewing report, visibility, and instance deletion.
 
 ![Pulse-automation-instances](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/3bc322af-a13f-489c-8699-187bce4d1097)
 
@@ -279,7 +281,7 @@ You can select an automation template from the following list in the drop-down b
 
 ***Add Automation Instances***
 
-The 'Add automation instances' button that allows you to create automation instances in the selected automation template.
+Utilize the dropdown menu to select an automation template from the available list when creating an automation instance
 
 ***Manage templates***
 
@@ -291,43 +293,43 @@ It provides users with the ability to arrange and display a list of automation i
 
 ***Template icon***
 
-The 'Bell' icon represents the enabled actions in the automation template instances. The following actions are available: 'Notification,' 'Assignment,' 'Membership,' and 'Skills'.
+The 'Bell' icon represents the actions enabled for notifications in the automation template. The available actions include 'Notification,' 'Assignment,' 'Membership,' and 'Skills.'
 
 ***Instances Title***
 
-The title of the automation instances should provide a generic explanation of its purpose.
+The title of the automation template should provide a generic explanation of its purpose.
 
 ***Edit Title***
 
-You can edit the automation instances title by clicking on the pencil icon next to Instances title.
+To modify the template title, simply click on the pencil icon located next to the template title.
 
 ***Notification Pills***
 
-The pills provide additional important information about the automation instances. In this case, it explains that it's a notification.
+The pills provide additional important information about the automation template. In this case, it explains that it's a notification.
 
 ***Reference***
 
-This serves as the reference for the automation instances, providing a unique identifier. It will be part of the unique identifier for the automation instance.
+This serves as the reference for the template, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
 ***Edit settings***
 
-Click on this cog icon to edit the automation instances settings.
+To make changes to the template, click on the 'Cog' icon.
 
 ***Duplicate Template***
 
-Click on this copy icon to duplicate the specific automation instances.
+To duplicate specific automation instances, click on this 'Copy' icon.
 
 ***Instances Report***
 
-Click on this Calendar icon to view the report page of the automation instances schedule. This report will display the 'Course full name', 'Message type,' 'Subject,' 'Full name,' 'Time created,' 'Scheduled time,' 'Status,' and you can also 'Download table data.'
+To access the report page of the automation instance schedule, click on the 'Calendar' icon. This report will provide details including 'Course full name,' 'Message type,' 'Subject,' 'Full name,' 'Time created,' 'Scheduled time,' 'Status,' and the option to 'Download table data.
 
 ***Visibility***
 
-Use the 'Eye' icon to toggle the automation instance's local enable or disable status. This will override the template's status. For example, even if the template is turned off, it can still be enabled here.
+To adjust the visibility of a template, simply click on the 'Eye' icon. A template set to 'Not Visible' will be concealed within courses. Existing automation instances will remain accessible, but new instances cannot be created
 
 ***Delete Instances***
 
-Clicking on this 'Bin' icon will remove the specific automation instances from the automation template.
+To remove specific automation instances from the automation template, simply click on the 'Bin' icon.
 
 
 ## General settings
@@ -456,19 +458,19 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
    Choose the sender of the notification from the following options:
 
-   **Course Teacher:** The notification will be sent from the course teacher (the first one assigned if there are several). If the user is not in any group, it falls back to the site support contact.
+   **Course Teacher:** The notification will be dispatched from the course teacher, specifically the first one assigned if there are multiple course teachers. In the event that the user is not part of any group, the notification will default to the site support contact.
 
    *`Note that this is determined by capability, not by an actual role.`*
 
-   **Group Teacher:** The notification will be sent from the non-editing teacher who is a member of the same group as the user (the first one assigned if there are several). If there's no non-editing teacher in the group, it falls back to the course teacher.
+   **Group Teacher:** The notification will be dispatched by the non-editing teacher who belongs to the same group as the user, specifically the first non-editing teacher assigned if there are multiple in the group. If no non-editing teacher is present in the group, the notification will default to the course teacher.
 
    *`Note that this is determined by capability, not by an actual role.`*
 
-   **Tenant Role (Workplace Feature):** The notification will be sent from the user assigned to the specified role in the tenant (the first one assigned if there are several). If there's no user with the selected role, it falls back to the site support contact.
+   **Tenant Role (Workplace Feature):** The notification will be initiated by the user designated to the specified role within the tenant, with preference given to the first one assigned if there are multiple users in that role. In the absence of any user with the selected role, the notification will revert to the site support contact.
 
    *`Note that this is determined by capability, not by an actual role.`*
 
-   **Custom:** If this option is selected, an additional setting for 'Sender Email' will become available. Here, you can enter a specific email address to be used as the sender.
+   **Custom:** If this option is enabled, an additional configuration for 'Sender Email' will be accessible. In this field, you have the option to specify a precise email address for use as the sender.
 
    ***Sender email:*** You can enter a specific email address to be used as the sender.
 
@@ -497,26 +499,25 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
    Choose the delay option for sending notifications.
 
-   **None:** Send notifications immediately upon the condition being met, considering the schedule limitations (e.g., weekday or time of day).
+   **None:** Send notifications immediately upon the condition being met.
 
-   **Before X Days/Hours:** Send the notification a specified number of days/hours before the condition is met. Note that this is only possible for timed events, e.g., appointment sessions.
+   **Before:** The notification to be dispatched a specified number of days or hours before the condition is met. It's important to note that this feature is exclusively applicable to timed events, such as appointment sessions.
 
-   **After X Days/Hours:** Send the notification a specified number of days/hours after the condition is met. This is possible for all conditions.
+   **After:** The notification to be dispatched a specific number of days or hours after the condition has been met. This functionality is available for all types of conditions..
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Delay' in the instance; otherwise, the automation templates option of the 'Delay' will be applied.`*
 
 4. **Delay duraion**
 
-   Enter the duration time for the delay in sending the notification. This duration should be specified in terms of days / hours / Minutes / Seconds depending upon the selected delay option.
+   The duration time for the delay in sending the notification. This duration should be specified in either days or hours, depending on the chosen delay option.
 
 5. **Suppress module**
 
-   
+   The "Suppress Module" functions by proactively preventing the dispatch of notifications once one or more selected activities have been successfully completed.
 
 6. **Suppress Operator**
 
-
-
+   The selection of the "suppression operator" is pivotal in determining the precise influence of these activities on the overall notification process.
 
 7. **Limit Number of Notifications**
 
@@ -550,13 +551,13 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
 12. **Header Content**
 
-   The context of email notifications refers to the information and elements displayed at the top of an email message before the main body of the email. This field supports filters and placeholders.
+   The context of email notifications encompasses the information and elements that are presented at the outset of an email message, preceding the main body of the email. This field is equipped to accommodate filters and placeholders
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Header Content' in the instance; otherwise, the automation templates option of the 'Header Content' will be applied.`*
 
 13. **Static Content**
 
-      The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
+      Static content is positioned in the second segment of the notification content. This static content also offers support for filters and placeholders.
 
       *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Static Content' in the instance; otherwise, the automation templates option of the 'Static Content' will be applied.`*
 
@@ -604,13 +605,13 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
 18. **Footer Content**
 
-      The context of notifications refers to the information and elements placed at the bottom of a notification message. This field supports filters and placeholders.
+      The context of notifications refers to the information and elements placed at the bottom of a notification message.
 
       *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Footer Content' in the instance; otherwise, the automation templates option of the 'Footer Content' will be applied.`*
 
 19. **Preview**
 
-      Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
+      This option displays the notification, enabling you to choose an example user for evaluating the notification's content within a modal window accessed by clicking the button.
 
 ![Pulse-automation-instances - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/e16ca2ac-c191-49cb-8c90-3089e1f852e3)
 
