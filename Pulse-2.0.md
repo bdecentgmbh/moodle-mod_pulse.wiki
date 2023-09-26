@@ -58,11 +58,11 @@ The 'Create new template' button that allow you to create custom templates for A
 
 ***Sort***
 
-It provides users with the ability to arrange and display a list of automation templates in a alphabetic order by the 'Reference' parameter.
+It provides with the ability to arrange and display a list of automation templates in a alphabetic order by the 'Reference' parameter.
 
 ***Filter***
 
-It provides the capability to filter and display a list of templates based on pre-defined categories
+It provides the capability to filter and display a list of templates based on course categories.
 
 ***Template icon***
 
@@ -289,7 +289,7 @@ The 'Manage Templates' button redirects you to the Manage Automation Templates l
 
 ***Sort***
 
-It provides users with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Reference'.
+It provides with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Reference'.
 
 ***Template icon***
 
@@ -614,5 +614,3 @@ To remove specific automation instances from the automation template, simply cli
       This option displays the notification, enabling you to choose an example user for evaluating the notification's content within a modal window accessed by clicking the button.
 
 ![Pulse-automation-instances - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/e16ca2ac-c191-49cb-8c90-3089e1f852e3)
-
-
