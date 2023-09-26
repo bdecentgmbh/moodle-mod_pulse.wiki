@@ -33,11 +33,7 @@ This setting allows you to control how many scheduled task notifications are sen
 ![Pulse-general-setting](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/fe81d840-4fb0-4c7f-a605-c09d8e7a3853)
 
 
-# Automation templates
-
-Users with the appropriate permissions create automation templates globally, outside of courses. The template itself doesn't perform any actions; it serves as the foundation for instances.
-
-## Relation between templates and instances
+# Relation between templates and instances
 
 The relationship between templates and instances ensures that settings defined in the template are synchronized with instances based on that template, except when a specific setting in an instance has been overridden. This means that any changes made to a setting in the template will automatically apply to all instances derived from the template.
 
@@ -45,6 +41,9 @@ For each setting within an instance, there is an override toggle available to pr
 
 Within the template, there is information indicating the number of instances where a setting has been locally overridden. Clicking on this number will open a modal with a link to the corresponding automation instance.
 
+# Automation templates
+
+Users with the appropriate permissions create automation templates globally, outside of courses. The template itself doesn't perform any actions; it serves as the foundation for instances.
 
 # Manage Automation templates lists
 
