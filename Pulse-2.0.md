@@ -8,7 +8,7 @@ The new Pulse architecture comprises the following key components:
 
 1. **Automation Templates:**
 
-   These are globally managed by users with the appropriate capabilities.
+   These are globally managed by automation managers with the appropriate capabilities.
 
 2. **Automation Instances:**
 
@@ -16,7 +16,7 @@ The new Pulse architecture comprises the following key components:
 
 3. **Automation Conditions:**
 
-   Conditions trigger the automation and rely on events and/or completion. They are built in a modular way.
+   Conditions trigger the automation and rely on events or completion. They are built in a modular way.
 
 4. **Automation Actions:**
 
