@@ -94,7 +94,7 @@ To adjust the visibility of a template, simply click on the 'Eye' icon. A templa
 
 ***Status***
 
-Use this toggle to enable or disable a template. When a template is disabled, it also disables all automation instances unless they are locally enabled using an override.
+Use this toggle to enable or disable a template. When a template is disabled, it also disables all automation instances unless they are locally enabled using an override. Enabling or disabling the template triggers the display of a modal window, allowing you to update the status of either the template alone or both the template and its instances.
 
 ***Number of Automation template instances Badge***
 
