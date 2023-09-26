@@ -45,6 +45,7 @@ For each setting within an instance, there is an override toggle available to pr
 
 Within the template, there is information indicating the number of instances where a setting has been locally overridden. Clicking on this number will open a modal with a link to the corresponding automation instance.
 
+
 # Manage Automation templates lists
 
 Automation templates can function in different ways based on their configuration. They can serve as 'default' templates that are applied to new courses, they can be mandated for every course, or they can be used to create an automation instance from within a course.
@@ -100,7 +101,9 @@ Use this toggle to enable or disable a template. When a template is disabled, it
 
 How many automation instances are using the template and the number in brackets indicates the number of disabled instances.
 
-### General settings
+
+
+## General settings
 
 1. **Title**
 
@@ -143,7 +146,7 @@ How many automation instances are using the template and the number in brackets 
 ![Pulse-automation-template - Edit settings](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/d4220218-02f2-4069-ace5-bcf05953250c)
 
 
-### Conditions
+## Conditions
 
 1. **Trigger**
 
@@ -170,7 +173,7 @@ How many automation instances are using the template and the number in brackets 
 ![Pulse-automation-template - Condition](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/843795af-0972-490b-b078-cf69fc837eb1)
 
 
-### Notifications
+## Notifications
 
 1. **Sender**
 
@@ -316,7 +319,7 @@ Use the 'Eye' icon to toggle the automation instance's local enable or disable s
 Clicking on this 'Bin' icon will remove the specific automation instances from the automation template.
 
 
-# General settings
+## General settings
 
 1. **Title**
 
@@ -432,7 +435,7 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 ![Pulse-automation-instances - Condition](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/00f33374-2235-495d-93c9-faed24a46aa7)
 
 
-### Notifications
+## Notifications
 
 1. **Sender**
 
