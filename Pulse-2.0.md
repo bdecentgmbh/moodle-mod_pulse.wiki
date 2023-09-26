@@ -2,6 +2,7 @@
 
 
 
+
 ## Architecture
 
 The new Pulse architecture comprises the following key components:
@@ -57,7 +58,7 @@ The 'Create new template' button that allow you to create custom templates for A
 
 ***Sort***
 
-It provides users with the ability to arrange and display a list of automation templates in a Alphabetic order by the 'Preferences'.
+It provides users with the ability to arrange and display a list of automation templates in a Alphabetic order by the 'Reference'.
 
 ***Filter***
 
@@ -79,7 +80,7 @@ You can edit the template title by clicking on the pencil icon next to the templ
 
 The pills provide additional important information about the automation template. In this case, it explains that it's a notification.
 
-***Preferences***
+***Reference***
 
 This serves as the reference for the template, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
@@ -97,7 +98,7 @@ Use this toggle to enable or disable a template. When a template is disabled, it
 
 ***Number of Automation template instances Badge***
 
-How many automation instances are using the template? The number in brackets indicates the number of disabled instances.
+How many automation instances are using the template and the number in brackets indicates the number of disabled instances.
 
 # General settings
 
@@ -105,7 +106,7 @@ How many automation instances are using the template? The number in brackets ind
 
    Provide a title for this automation template. This title is for administrative purposes and helps in identifying the template.
 
-2. **Preference**
+2. **Reference**
 
    Assign a reference to this automation template. This identifier is also for administrative purposes and assists in uniquely identifying the template.
 
@@ -272,7 +273,7 @@ The 'Manage Templates' button redirects you to the Manage Automation Templates l
 
 ***Sort***
 
-It provides users with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Preferences'.
+It provides users with the ability to arrange and display a list of automation instances in a Alphabets order by the 'Reference'.
 
 ***Templates icon***
 
@@ -290,7 +291,7 @@ You can edit the automation instances title by clicking on the pencil icon next 
 
 The pills provide additional important information about the automation instances. In this case, it explains that it's a notification.
 
-***Preferences***
+***Reference***
 
 This serves as the reference for the automation instances, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
