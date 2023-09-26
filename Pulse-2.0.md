@@ -315,7 +315,7 @@ This serves as the reference for the instance, providing a unique identifier. It
 
 To make changes to the instance, click on the 'Cog' icon.
 
-***Duplicate Template***
+***Duplicate Instance***
 
 To duplicate specific automation instances, click on this 'Copy' icon.
 
