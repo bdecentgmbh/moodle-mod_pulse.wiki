@@ -130,7 +130,7 @@ How many automation instances are using the template and the number in brackets 
 
 6. **Tags**
 
-   Add tags to this template for administrative purposes. Tags can help categorize and organize templates.
+   Adding tags can help categorize and organize templates for administrative purposes.
 
 7. **Available for tenants**
 
@@ -138,7 +138,7 @@ How many automation instances are using the template and the number in brackets 
 
 8. **Available in Course Categories**
 
-   Choose the course categories where this template should be available. Select one or more categories to determine where users can create instances based on this template.
+   Choose the course categories to be available for the specific template. Select one or more categories to determine where users can create instances based on this template. If no categories are selected, it will be available for all categories.
 
 ![Pulse-automation-template - Edit settings](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/d4220218-02f2-4069-ace5-bcf05953250c)
 
@@ -348,7 +348,7 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
 5. **Tags**
 
-   Add tags to this template for administrative purposes. Tags can help categorize and organize templates.
+   Adding tags can help categorize and organize templates for administrative purposes.
 
    *`Toggle button - If you enable the toggle button, the provided value will be applied for the 'tags' in the instance; otherwise, the automation templates value of the 'tags' will be applied.`*
 
