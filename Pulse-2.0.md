@@ -281,7 +281,7 @@ You can select an automation template from the following list in the drop-down b
 
 ***Add Automation Instances***
 
-The 'Add automation instances' button that allow you to create custom 'instance' for automation templates.
+The 'Add automation instances' button that allow you to create custom 'instance' for automation template.
 
 ***Manage templates***
 
@@ -614,3 +614,4 @@ To remove specific automation instances from the automation template, simply cli
       This option displays the notification, enabling you to choose an example user for evaluating the notification's content within a modal window accessed by clicking the button.
 
 ![Pulse-automation-instances - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/e16ca2ac-c191-49cb-8c90-3089e1f852e3)
+The 'Add automation instances' button that allow you to create custom 'instance' for auto
