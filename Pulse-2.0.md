@@ -248,7 +248,7 @@ The count of automation instances currently utilizing the template is displayed,
 
 10. **Header Content**
 
-   The context of email notifications encompasses the information and elements that are presented at the outset of an email message, preceding the main body of the email. This field is equipped to accommodate filters and placeholders
+      The context of email notifications encompasses the information and elements that are presented at the outset of an email message, preceding the main body of the email. This field is equipped to accommodate filters and placeholders
 
 11. **Static Content**
 
@@ -539,21 +539,21 @@ To remove specific automation instances from the automation template, simply cli
 
 10. **BCC**
 
-   The selected roles with the capability to receive notifications will be used as a BCC (Blind Carbon Copy) to the main recipient.
+      The selected roles with the capability to receive notifications will be used as a BCC (Blind Carbon Copy) to the main recipient.
 
-   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'BCC' in the instance; otherwise, the automation templates option of the 'BCC' will be applied.`*
+      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'BCC' in the instance; otherwise, the automation templates option of the 'BCC' will be applied.`*
 
 11. **Subject**
 
-   Refers to the title that you would provide for an notification to briefly describe the content or purpose of the notification.
+      Refers to the title that you would provide for an notification to briefly describe the content or purpose of the notification.
 
-   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Subject' in the instance; otherwise, the automation templates option of the 'Subject' will be applied.`*
+      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Subject' in the instance; otherwise, the automation templates option of the 'Subject' will be applied.`*
 
 12. **Header Content**
 
-   The context of email notifications encompasses the information and elements that are presented at the outset of an email message, preceding the main body of the email. This field is equipped to accommodate filters and placeholders
+      The context of email notifications encompasses the information and elements that are presented at the outset of an email message, preceding the main body of the email. This field is equipped to accommodate filters and placeholders
 
-   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Header Content' in the instance; otherwise, the automation templates option of the 'Header Content' will be applied.`*
+      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Header Content' in the instance; otherwise, the automation templates option of the 'Header Content' will be applied.`*
 
 13. **Static Content**
 
