@@ -47,7 +47,7 @@ Users with the appropriate permissions create automation templates globally, out
 
 # Manage Automation templates lists
 
-Automation templates can function in different ways based on their configuration. They can serve as 'default' templates that are applied to new courses, they can be mandated for every course, or they can be used to create an automation instance from within a course.
+The 'Manage Automation Templates' provides comprehensive control over your automation templates. It empowers you to create new templates, efficiently organize existing ones through sorting and category-based filtering. This presents a list of templates, each accompanied by additional options such as visibility, status, and editing capabilities for individual templates.
 
 ![Pulse-automation-template-lists](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/ab734e1e-759f-4d11-928b-8c285eb44f67)
 
@@ -208,7 +208,9 @@ How many automation instances are using the template and the number in brackets 
 
 3. **Delay**
 
-   A notification that is postponed for a specific period before it is sent to the recipient. Choose the delay option for sending notifications.
+   A notification that is postponed for a specific period before it is sent to the recipient.
+
+   Choose the delay option for sending notifications.
 
    **None:** Send notifications immediately upon the condition being met, considering the schedule limitations (e.g., weekday or time of day).
 
@@ -216,39 +218,43 @@ How many automation instances are using the template and the number in brackets 
 
    **After X Days/Hours:** Send the notification a specified number of days/hours after the condition is met. This is possible for all conditions.
 
-4. **Limit Number of Notifications**
+4. **Delay duraion**
+
+   Enter the duration time for the delay in sending the notification. This duration should be specified in terms of day or hours depending upon the selected delay option.
+
+5. **Limit Number of Notifications**
 
     This limit is typically imposed to prevent users from receiving an excessive number of notifications, which could be overwhelming or spammy. Enter a number to limit the total number of notifications sent. Enter "0" for no limit. This is only relevant if the schedule is not set to "Once."
 
-5. **Recipients**
+6. **Recipients**
 
    Select one or more roles that have the capability to receive notifications. By default, it's set for all graded roles, including students. Users selected here will be used in the query to determine who gets notifications.
 
-6. **CC**
+7. **CC**
 
    Select course context and user context roles that will receive the notification as a CC (Carbon Copy) alongside the main recipient. Course context roles determine users based on their enrollment in the course and membership in a group, while user context roles determine users based on their relationship to the recipient (assigned role in user).
 
-7. **BCC**
+8. **BCC**
 
    Select course context and user context roles that will receive the notification as a BCC (Blind Carbon Copy) alongside the main recipient. Course context roles determine users based on their enrollment in the course and membership in a group, while user context roles determine users based on their relationship to the recipient (assigned role in user).
 
-8. **Subject**
+9. **Subject**
 
    Refers to the title or headline that you would provide for an notification to briefly describe the content or purpose of the notification
 
-9. **Header Content**
+10. **Header Content**
 
    The context of email notifications refers to the information and elements displayed at the top of an email message before the main body of the email. This field supports filters and placeholders.
 
-10. **Static Content**
+11. **Static Content**
 
       Static contents are placed in the second part of the notification content, Static content also supports filters and placeholders.
 
-11. **Footer Content**
+12. **Footer Content**
 
       The context of notifications refers to the information and elements placed at the bottom of a notification message.
 
-12. **Preview**
+13. **Preview**
 
       Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
 
@@ -499,49 +505,62 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Delay' in the instance; otherwise, the automation templates option of the 'Delay' will be applied.`*
 
-4. **Limit Number of Notifications**
+4. **Delay duraion**
+
+   Enter the duration time for the delay in sending the notification. This duration should be specified in terms of days / hours / Minutes / Seconds depending upon the selected delay option.
+
+5. **Suppress module**
+
+   
+
+6. **Suppress Operator**
+
+
+
+
+7. **Limit Number of Notifications**
 
    This limit is typically imposed to prevent users from receiving an excessive number of notifications, which could be overwhelming or spammy. Enter a number to limit the total number of notifications sent. Enter "0" for no limit. This is only relevant if the schedule is not set to "Once."
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Limit Number of Notifications' in the instance; otherwise, the automation templates option of the 'Limit Number of Notifications' will be applied.`*
 
-5. **Recipients**
+8. **Recipients**
 
-   Select one or more roles that have the capability to receive notifications. By default, it's set for all graded roles, including students. Users selected here will be used in the query to determine who gets notifications.
+   The selected roles with the capability to receive notifications will be used for determining the recipients of notifications.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Recipients' in the instance; otherwise, the automation templates option of the 'Recipients' will be applied.`*
 
-6. **CC**
+9. **CC**
 
-   Select course context and user context roles that will receive the notification as a CC (Carbon Copy) to the main recipient. Course context roles determine users by enrolment in the course and membership of a group, while user context roles determine users by their relation to the recipient (assigned role in user).
+   The selected roles with the capability to receive notifications will be used as a CC (Carbon Copy) to the main recipient.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'CC' in the instance; otherwise, the automation templates option of the 'CC' will be applied.`*
 
-7. **BCC**
+10. **BCC**
 
-   Select course context and user context roles that will receive the notification as a BCC (Blind Carbon Copy) to the main recipient. Course context roles determine users by enrolment in the course and membership of a group, while user context roles determine users by their relation to the recipient (assigned role in user).
+   The selected roles with the capability to receive notifications will be used as a BCC (Blind Carbon Copy) to the main recipient.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'BCC' in the instance; otherwise, the automation templates option of the 'BCC' will be applied.`*
 
-8. **Subject**
+11. **Subject**
 
-   Refers to the title or headline that you would provide for an notification to briefly describe the content or purpose of the notification
+   Refers to the title that you would provide for an notification to briefly describe the content or purpose of the notification.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Subject' in the instance; otherwise, the automation templates option of the 'Subject' will be applied.`*
 
-9. **Header Content**
+12. **Header Content**
 
    The context of email notifications refers to the information and elements displayed at the top of an email message before the main body of the email. This field supports filters and placeholders.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Header Content' in the instance; otherwise, the automation templates option of the 'Header Content' will be applied.`*
 
-10. **Static Content**
+13. **Static Content**
 
       The context of email notifications refers to the fixed or unchanging elements within the email that do not vary from one email to another. This field supports filters and placeholders.
 
       *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Static Content' in the instance; otherwise, the automation templates option of the 'Static Content' will be applied.`*
 
-11. **Dynamic Content**
+14. **Dynamic Content**
 
       Select an activity within the course to add content below the static content. This is only available in the automation instance within the course.
 
@@ -555,7 +574,7 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
       ***Book:*** When you select the 'Book' activity option in Dynamic content, the 'Content Type' and 'Content Length' and 'Chapters' options will become visible.
 
-12. **Content Type**
+15. **Content Type**
 
       Refers to the format of the content being used that helps to describe the type of data or information contained within a resource. Please note that this feature supports specific mod types, such as Page and Book.
 
@@ -565,7 +584,7 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
       **Content**: If this option is chosen, the content of the selected activity will be included in the notification body.
 
-14. **Content Length**
+16. **Content Length**
 
       Refers to the size or extent of a piece of content.
 
@@ -577,19 +596,19 @@ Clicking on this 'Bin' icon will remove the specific automation instances from t
 
       **Full, Not Linked**: If 'Full, Not Linked' is selected, the entire content shall be used without a link to the content afterward.
 
-15. ***Chapters***
+17. ***Chapters***
 
       Refer to the divisions or sections within a book that help organize and structure the content.
 
       Select which chapters of the chosen activity will be included in the notification body. To view the chapter content, select the specific chapter using the 'Chapters' option and the content using the 'Content' option for the 'Book' activity.
 
-15. **Footer Content**
+18. **Footer Content**
 
       The context of notifications refers to the information and elements placed at the bottom of a notification message. This field supports filters and placeholders.
 
       *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Footer Content' in the instance; otherwise, the automation templates option of the 'Footer Content' will be applied.`*
 
-16. **Preview**
+19. **Preview**
 
       Click this button to open a modal window that displays the notification, allowing you to select an example user to determine the content of the notification.
 
