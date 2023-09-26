@@ -3,7 +3,7 @@
 Pulse streamlines and automates processes within the system based on predefined conditions or events. When these conditions are met, such as a student completing an assignment or an important announcement being made, Pulse takes immediate action by sending notifications to the relevant users. This functionality not only simplifies and expedites communication but also enhances user engagement and overall efficiency within the system. Pulse's ability to automate notifications can greatly improve the user experience and reduce the manual effort required for managing and disseminating important information.
 
 
-## Architecture
+# Architecture
 
 The new Pulse architecture comprises the following key components:
 
@@ -100,7 +100,7 @@ Use this toggle to enable or disable a template. When a template is disabled, it
 
 How many automation instances are using the template and the number in brackets indicates the number of disabled instances.
 
-# General settings
+### General settings
 
 1. **Title**
 
