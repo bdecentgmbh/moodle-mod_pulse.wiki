@@ -281,11 +281,11 @@ You can select an automation template from the following list in the drop-down b
 
 ***Add Automation Instances***
 
-Utilize the dropdown menu to select an automation template from the available list when creating an automation instance
+The 'Add automation instances' button that allow you to create custom 'instance' for automation templates.
 
 ***Manage templates***
 
-The 'Manage Templates' button redirects you to the Manage Automation Templates listing page.
+The 'Manage Templates' button redirects you to the Manage Automation Templates listing page to manage it.
 
 ***Sort***
 
@@ -293,27 +293,27 @@ It provides with the ability to arrange and display a list of automation instanc
 
 ***Template icon***
 
-The 'Bell' icon represents the actions enabled for notifications in the automation template. The available actions include 'Notification,' 'Assignment,' 'Membership,' and 'Skills.'
+The 'Bell' icon represents the actions enabled for notifications in the automation template instance. The available actions include 'Notification,' 'Assignment,' 'Membership,' and 'Skills.'
 
 ***Instances Title***
 
-The title of the automation template should provide a generic explanation of its purpose.
+The title of the automation template instance should provide a generic explanation of its purpose.
 
 ***Edit Title***
 
-To modify the template title, simply click on the pencil icon located next to the template title.
+To modify the template title, simply click on the pencil icon located next to the instance title.
 
 ***Notification Pills***
 
-The pills provide additional important information about the automation template. In this case, it explains that it's a notification.
+The pills provide additional important information about the automation instance. In this case, it explains that it's a notification.
 
 ***Reference***
 
-This serves as the reference for the template, providing a unique identifier. It will be part of the unique identifier for the automation instance.
+This serves as the reference for the instance, providing a unique identifier. It will be part of the unique identifier for the automation instance.
 
 ***Edit settings***
 
-To make changes to the template, click on the 'Cog' icon.
+To make changes to the instance, click on the 'Cog' icon.
 
 ***Duplicate Template***
 
@@ -336,7 +336,7 @@ To remove specific automation instances from the automation template, simply cli
 
 1. **Title**
 
-   Provide a title for this automation template. This title is for administrative purposes and helps in identifying the template.
+   Provide a title for this automation template instance. This title is for administrative purposes and helps in identifying the template.
 
    *`Toggle button - If you enable the toggle button, the provided value will be applied for the 'title' in the instance; otherwise, the automation templates value of the 'title'  will be applied.`*
 
