@@ -563,17 +563,9 @@ To remove specific automation instances from the automation template, simply cli
 
 14. **Dynamic Content**
 
-      Select an activity within the course to add content below the static content. This is only available in the automation instance within the course.
+      This option allows teachers to incorporate content or descriptions from various activities into the notification. Dynamic content is placed after the static content and before the footer. It supports filters and placeholders.
 
-      *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Dynamic Content' in the instance; otherwise, the automation templates option of the 'Dynamic Content' will be applied.`*
-
-      Choose the option on the Dynamic content:
-
-      **None:** This option will disable the Dynamic content of the notification on the automation instances.
-
-      ***Page:*** When you select the 'Page' activity option in Dynamic content, the 'Content Type' and 'Content Length' options will become visible.
-
-      ***Book:*** When you select the 'Book' activity option in Dynamic content, the 'Content Type' and 'Content Length' and 'Chapters' options will become visible.
+Note: The Dynamic Content option is visible only on the automation instance page. The data from the selected dynamic content activity will be used as a placeholder for "Mod_".
 
 15. **Content Type**
 
@@ -581,9 +573,13 @@ To remove specific automation instances from the automation template, simply cli
 
       Choose the type of content to be added below the Dynamic content:
 
+      **Placeholder:** The dynamic activity will only be used to fill the "Mod_" placeholders. The actual content of the notification won't be affected.
+
       **Description**: If this option is selected, the description of the chosen activity will be included in the body of the notification.
 
-      **Content**: If this option is chosen, the content of the selected activity will be included in the notification body.
+      **Content**: 
+               * The content of the selected activity will be included in the notification body. it only available for the Page and Books modules.
+               * For Books modules, its chapters are used as content. Using the "Chapter" config, teachers can specify which chapter to include with the notification.
 
 16. **Content Length**
 
@@ -601,7 +597,7 @@ To remove specific automation instances from the automation template, simply cli
 
       Refer to the divisions or sections within a book that help organize and structure the content.
 
-      Select which chapters of the chosen activity will be included in the notification body. To view the chapter content, select the specific chapter using the 'Chapters' option and the content using the 'Content' option for the 'Book' activity.
+      Select which chapter of the chosen activity will be included in the notification body. To view the chapter content, select the specific chapter using the 'Chapters' option and the content using the 'Content' option for the 'Book' activity.
 
 18. **Footer Content**
 
