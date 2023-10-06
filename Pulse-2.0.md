@@ -565,7 +565,7 @@ To remove specific automation instances from the automation template, simply cli
 
       This option allows teachers to incorporate content or descriptions from various activities into the notification. Dynamic content is placed after the static content and before the footer. It supports filters and placeholders.
 
-Note: The Dynamic Content option is visible only on the automation instance page. The data from the selected dynamic content activity will be used as a placeholder for "Mod_".
+      **Note:** The Dynamic Content option is visible only on the automation instance page. The data from the selected dynamic content activity will be used as a placeholder for "Mod_".
 
 15. **Content Type**
 
