@@ -611,7 +611,7 @@ To remove specific automation instances from the automation template, simply cli
 
 ![Pulse-automation-instances - Notification](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/e16ca2ac-c191-49cb-8c90-3089e1f852e3)
 
-## Pulse Email Placeholders
+# Pulse Email Placeholders
 Email placeholders are dynamic variables that can be used to personalize and customize email notifications sent from our pulse. These placeholders automatically populate with specific user or system information when an email is generated, ensuring that each recipient receives relevant and personalized content.
 
 ![placeholder](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/98076459/f72635aa-cb7b-4610-981d-9e9e5330b1db)
