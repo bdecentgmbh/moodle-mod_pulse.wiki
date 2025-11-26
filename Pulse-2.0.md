@@ -32,6 +32,56 @@ This configuration option enables precise control over the quantity of scheduled
 
 ![Pulse-general-setting](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/fe81d840-4fb0-4c7f-a605-c09d8e7a3853)
 
+**Available events (Events Condition)**
+
+This setting determines which Moodle events are available for selection in the Events condition within automation templates and instances. By default, the most commonly used events are included, but site administrators can customize this list to include additional events or remove unused ones.
+
+The default events include:
+- Course events (course viewed, course completed, activity/resource created)
+- Assignment events (extension granted, submission created, submission graded)
+- Forum events (discussion created, post created)
+- Quiz events (attempt started, attempt submitted)
+- Enrollment events (user enrolled, user unenrolled)
+- Completion & grading events (activity completion updated, user graded)
+
+Site administrators can access this setting through: **Site administration → Plugins → Activity modules → Pulse → Events condition settings**
+
+![Event-conditions](https://github.com/user-attachments/assets/1212e89c-8c73-491b-ac4e-daf88c987863)
+
+**Custom mail recipients (Notification Action)**
+
+This setting allows site administrators to define custom email addresses that can receive Pulse notifications, even if they are not Moodle users. This is useful for sending notifications to department email addresses, external stakeholders, or support teams.
+
+***How to configure:***
+
+Enter one recipient per line in the format: `Name, Email Address`
+
+Examples:
+- `HR Department, hr@mycompany.com`
+- `Finance Team, finance@mycompany.com`
+- `Bob Smith, bob@teacherorg.com.au`
+
+***Using custom recipients:***
+
+After configuring custom recipients in this global setting, they will appear in the Recipients, CC, and BCC dropdowns when configuring automation template and instance notifications. They are displayed in the format: `Name (email@address.com)`
+
+**Default last name for service accounts**
+
+This setting provides a fallback last name for custom email recipients when no last name is specified in their name. This is important because:
+- Moodle requires both first and last names for user accounts
+- Without a last name, Moodle may automatically delete incomplete user accounts
+- Placeholders like `{User_Fullname}` may cause errors if last name is missing
+
+**Default value:** `Service Account`
+
+Example: If you add a custom recipient as `"Finance, finance@company.com"` with default last name set to "Service Account", the system creates:
+- First name: Finance
+- Last name: Service Account
+- Email: finance@company.com
+
+Site administrators can access these settings through: **Site administration → Plugins → Activity modules → Pulse → Pulse notifications**
+
+![custom-email-address](https://github.com/user-attachments/assets/6f3ae7d3-d2ea-4459-90d9-e32b9aae9df2)
 
 # Relation between templates and instances
 
@@ -160,6 +210,14 @@ The count of automation instances currently utilizing the template is displayed,
    ***Session:*** This automation will be triggered when a session is booked within the course. This trigger is only available within the course and should be selected within the automation instance.
 
    ***Cohort Membership:*** This automation will be triggered if the user is a member of one of the selected cohorts.
+
+   ***Course Group:*** This automation will be triggered based on the user's membership in course groups. You will need to configure the group criteria within the automation instance.
+
+   ***Course Dates:*** This automation will be triggered when the course start date or course end date is reached. This trigger is based on course dates, not individual enrolment dates, making it ideal for sending notifications to all enrolled users at a specific point in the course timeline.
+
+   ***User Inactivity:*** This automation will be triggered when a user has been inactive for a specified period. Inactivity can be measured based on course access or activity completion, making it ideal for re-engaging students who have stopped participating.
+
+   ***Events:*** This automation will be triggered when specific Moodle events occur, such as assignment extensions being granted, submissions being created, or discussions being started. This condition monitors events in real-time and can target either the user affected by the event or the user who triggered it.
 
 2. **Trigger operator**
 
@@ -391,15 +449,49 @@ To remove specific automation instances from the automation template, simply cli
 
 2. **Activity completion**
 
-   This automation will be triggered when an activity within the course is marked as completed. You will need to specify the activity within the automation instance. The options for activity completion include:
+![activity-completion-options](https://github.com/user-attachments/assets/a0c78d5a-5135-4df3-8965-7acec82723ef)
+
+   This automation will be triggered when activities within the course reach specific completion states.
 
    **Disabled:** Activity completion condition is disabled.
 
-   **All:** Activity completion condition applies to all enrolled users. Enabling this option will make the 'Select Activities' option visible.
+   **All:** Activity completion condition applies to all enrolled users. Enabling this option will make the activity completion configuration options visible.
 
-   **Upcoming:** Activity completion condition only applies to future enrollments. Enabling this option will make the 'Select Activities' option visible.
+   **Upcoming:** Activity completion condition only applies to future enrollments. Enabling this option will make the activity completion configuration options visible.
 
-   ***Select Activities:*** This setting allows you to choose from all available activities within your course that have completion configured. This selection determines which specific activities will trigger the automation when their completion conditions are met.
+   ***Method:*** This setting determines how activity completion is evaluated:
+
+   **Activity count** — The automation triggers when a specified number of activities have been completed. This is useful when you want to trigger an action after students complete any X activities, regardless of which specific activities they are. Enabling this option will make the 'Number of activities' field visible.
+
+   **Selected activities** — The automation triggers based on the completion of specific selected activities. This allows you to target particular activities in your course. Enabling this option will make the 'Select activities' and 'Activities matching' options visible.
+
+   ***Number of activities:*** This field specifies how many activities must be completed to trigger the automation. This option is only available when Method is set to 'Activity count'.
+
+   *Example: If set to "3", the automation will trigger when the student completes any 3 activities from the selected activities list.*
+
+   ***Select activities:*** This multi-select field allows you to choose specific activities from your course. Only activities with completion tracking enabled are available for selection. This field is available in the instance (not in the template) as it requires course-specific activities.
+
+   *Note: Even when using the "Activity count" method, you must select activities. The system counts completions from this pool of selected activities.*
+
+   ***Activities matching:*** This setting determines how selected activities are evaluated. This option is only available when Method is set to 'Selected activities'.
+
+   **ANY** — The automation triggers when any one of the selected activities is completed. This is useful for alternatives or when you want flexibility in which activity students complete.
+
+   **ALL** — The automation triggers only when all of the selected activities are completed. This ensures students have completed every selected activity before the automation runs.
+
+   *Example: If you select 3 assignments and set this to "ALL", students must complete all 3 assignments before receiving the notification. If set to "ANY", completing just 1 of the 3 assignments will trigger the automation.*
+
+   ***Completion status:*** This setting determines which completion state is required for activities to count toward triggering the automation:
+
+   **Completed** — All completion conditions of the activity must be met. For example, if an activity requires "View" AND "Submit assignment", both conditions must be completed. If the activity has a passing grade requirement, it must be achieved.
+
+   **Partially completed** — At least one, but not all, completion conditions of the activity have been met. For example, if an assignment has completion conditions for "View" AND "Make a submission", the student has viewed it but not submitted yet. This is useful for identifying students who started but didn't finish an activity.
+
+   *Note: This status only applies to activities with multiple completion conditions. Activities with a single completion condition cannot be partially completed.*
+
+   **Failed** — The activity is marked as completed, but the student did not achieve the passing grade. This status only applies to activities with passing grade requirements (e.g., assignments, quizzes with grade-to-pass settings).
+
+   **Passed** — The activity is completed with a passing grade. This status only applies to activities with passing grade requirements.
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Activity completion' in the instance; otherwise, the automation templates of the 'Activity completion' option will be applied.`*
 
@@ -447,7 +539,186 @@ To remove specific automation instances from the automation template, simply cli
 
    **Upcoming:** Course completion condition only applies to future enrollments.
 
-![Pulse-automation-instances - Condition](https://github.com/bdecentgmbh/moodle-mod_pulse/assets/57126778/00f33374-2235-495d-93c9-faed24a46aa7)
+7. **Course group**
+
+![course-groups-options](https://github.com/user-attachments/assets/337a9846-c5fa-4a73-9f61-37360992b7c2)
+
+   This automation will be triggered based on the user's course group membership. The options for course group include:
+
+   **Disabled:** Course group condition is disabled.
+
+   **All:** Course group condition applies to all enrolled users. Enabling this option will make the 'Course groups' option visible.
+
+   **Upcoming:** Course group condition only applies to future enrollments. Enabling this option will make the 'Course groups' option visible.
+
+   ***Course groups:*** This setting determines which users will trigger the automation based on their group membership:
+
+   **No group** — Automation will only trigger for users who are not members of any group in the course.
+
+   **Any group** — Automation will only trigger for users who are members of any group in the course.
+
+   **Select groups** — Automation will only trigger for users who are members of at least one of the selected groups. Enabling this option will make the 'Select groups' field visible.
+
+   *Note: If this is selected in the template and no group is available or selected in the instance, then it will not have any effect (no group membership is required to trigger the action).*
+
+   **Selected groupings** — Automation will only trigger for users who are members of at least one group within the selected groupings. Enabling this option will make the 'Select groupings' field visible.
+
+   *Note: If this is selected in the template and no grouping is available or selected in the instance, then it will not have any effect (no group membership is required to trigger the action).*
+
+   ***Select groups:*** This field allows you to choose specific course groups. Only users who belong to at least one of these selected groups will trigger the automation. This option is only available when 'Course groups' is set to 'Select groups'.
+
+   *Note: This field will only be available in the instance, not in the template, as it requires course-specific groups.*
+
+   ***Select groupings:*** This field allows you to choose specific course groupings. Users who belong to any group within these selected groupings will trigger the automation. This option is only available when 'Course groups' is set to 'Selected groupings'.
+
+   *Note: This field will only be available in the instance, not in the template, as it requires course-specific groupings.*
+
+   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Course group' in the instance; otherwise, the automation templates option of the 'Course group' will be applied.`*
+
+8. **Course dates**
+
+![course-dates-condition-options](https://github.com/user-attachments/assets/8a707a2d-1d92-4baa-b8d3-ecc23f373ebb)
+
+   This automation will be triggered when the course start date or course end date is reached. Unlike enrolment-based conditions, this trigger is based on the course's scheduled dates, making it ideal for sending notifications to all users who were enrolled before a specific course milestone. The options for course dates include:
+
+   **Disabled:** Course dates condition is disabled.
+
+   **All:** Course dates condition applies to all users enrolled before the selected course date is reached. Enabling this option will make the 'Course date type' option visible.
+
+   **Upcoming:** Course dates condition only applies to users enrolled before the selected course date. This is the recommended setting for course dates to ensure notifications are sent based on course timeline events. Enabling this option will make the 'Course date type' option visible.
+
+   ***Course date type:*** This setting determines which course date will trigger the automation:
+
+   **Course start date** — The automation will be triggered when the course start date is reached. All users enrolled before (or on) the course start date will receive the notification. Users who enrol after the course has started will not be included.
+
+   *Example: If a course starts on December 1st, students enrolled on November 15th and November 28th will receive notifications (with any configured delay applied from the start date). A student enrolled on December 20th will not receive the notification.*
+
+   **Course end date** — The automation will be triggered when the course end date is reached. All users enrolled before (or on) the course end date with active enrolments will receive the notification.
+
+   ***Working with delays:***
+
+   The Course dates condition works seamlessly with notification delays (configured in the Notifications section):
+
+   **None** — Notification is sent exactly when the course date is reached.
+
+   **Before** — Notification is sent a specified number of days/hours before the course date. For example, "3 days before course start" will send the notification 3 days prior to the course start date.
+
+   **After** — Notification is sent a specified number of days/hours after the course date. For example, "3 days after course start" will send the notification 3 days after the course start date.
+
+   ***Important notes:***
+
+   - This condition is based on **course dates**, not individual enrolment dates. All eligible users receive notifications at the same time relative to the course date.
+   - Only users who enrolled **before the target date** (course date + delay) will receive notifications.
+   - The condition uses a scheduled task that runs periodically to check if course dates have been reached.
+   - For course end date, only users with active enrolments are considered.
+
+   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Course dates' in the instance; otherwise, the automation templates option of the 'Course dates' will be applied.`*
+
+9. **User inactivity**
+
+![user-inactivity-options](https://github.com/user-attachments/assets/a19e62db-906a-482c-aa74-2df0e6b5b01c)
+
+   This automation will be triggered when a user has been inactive for a specified period. This condition helps identify and re-engage students who have stopped participating in the course. The options for user inactivity include:
+
+   **Disabled:** User inactivity condition is disabled.
+
+   **All:** User inactivity condition applies to all enrolled users. Enabling this option will make the 'User inactivity' type and related settings visible.
+
+   **Upcoming:** User inactivity condition only applies to future enrollments. Enabling this option will make the 'User inactivity' type and related settings visible.
+
+   ***User inactivity type:*** This setting determines how inactivity is measured:
+
+   **Based on access** — Triggers if the student has not accessed/opened the course during the inactivity period specified below. The system checks:
+   - Last access time from course logs
+   - User enrollment time (to avoid triggering for newly enrolled students)
+   - Course access logs (if logging is enabled)
+
+   **Based on activity completion** — Triggers if the student has not completed any activity during the inactivity period specified below. The system checks:
+   - Activity completion records
+   - Only counts activities that are marked as completed (not in progress)
+   - Filters by the "Included activities" setting
+
+   ***Included activities:*** This setting determines which activities count toward activity completion for inactivity detection. This option is only visible when "Based on activity completion" is selected.
+
+   **All activities** — All course activities with completion tracking are considered. If the student completes any activity, they are considered active.
+
+   **Completion relevant activities** — Only activities that are part of the course completion criteria are considered. This focuses on key activities required for course completion, ignoring optional or supplementary activities.
+
+   ***Inactivity period:*** Duration input field that determines how long the student must be inactive before the condition triggers an action. You can specify the duration in:
+   - Minutes
+   - Hours
+   - Days
+   - Weeks
+
+   *Example: If set to "7 days", the automation will trigger for users who have not been active in the last 7 days.*
+
+   ***Require previous activity:*** Select setting (default: false) that controls whether the user must have been previously active before being considered inactive.
+
+   **No (default)** — The automation will trigger for any user who is inactive, even if they were never active in the course.
+
+   **Yes** — The automation will only trigger if the user had been active previously within the activity period defined below. This prevents triggering for users who never engaged with the course in the first place.
+
+   *Use case: Enable this to target only students who were previously engaged but have since become inactive, rather than students who never started.*
+
+   ***Activity period:*** Duration input field that defines the lookback window for checking if the user was previously active. This field is only visible when "Require previous activity" is enabled. You can specify the duration in:
+   - Minutes
+   - Hours
+   - Days
+   - Weeks
+
+   *Example: If "Inactivity period" is 7 days and "Activity period" is 30 days, the automation will only trigger for users who:*
+   1. *Had activity in the last 30 days (were previously engaged), AND*
+   2. *Have been inactive for the last 7 days (stopped participating recently)*
+
+
+   *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'User inactivity' in the instance; otherwise, the automation templates option of the 'User inactivity' will be applied.`*
+
+10. **Events**
+
+![event-condition-options](https://github.com/user-attachments/assets/e234c914-29cf-48bc-8004-a115804e8585)
+
+   This automation will be triggered when specific Moodle events occur in your course. This condition monitors events in real-time, such as assignment extensions being granted, submissions being created, quiz attempts being submitted, or forum discussions being started. The options for events include:
+
+   **Disabled:** Events condition is disabled.
+
+   **All:** Events condition applies to all enrolled users. Enabling this option will make the event configuration options visible.
+
+   **Upcoming:** Events condition only applies to future enrollments. Enabling this option will make the event configuration options visible.
+
+   ***Event:*** Select the specific event that will trigger this automation. The available events are configured by the site administrator.
+
+   ***User:*** This setting determines which user will receive the notification when the event occurs:
+
+   **Affected user** — The user who is directly affected by the event. For example:
+   - When an assignment extension is granted, the affected user is the student who received the extension
+   - When a submission is graded, the affected user is the student whose work was graded
+   - When a user is enrolled, the affected user is the newly enrolled student
+
+   **Related user** — The user who triggered or caused the event to occur. For example:
+   - When an assignment extension is granted, the related user is the teacher who granted the extension
+   - When a submission is graded, the related user is the grader/teacher
+   - When a forum post is created, the related user is the person who created the post
+
+   **All users** — All enrolled users in the course will receive the notification when the event occurs.
+
+   *Example use case: When a teacher grants an assignment extension, you can automatically notify the student (affected user) about their new submission deadline without requiring manual communication.*
+
+   ***Event context:*** This setting determines where the event must occur to trigger the automation:
+
+   **None** — Only core Moodle events or course-level events will trigger the automation. This is the default setting and works for system-wide events.
+
+   **Everywhere** — Events that occur anywhere in the course context or any course activity will trigger the automation. This includes events from all activities (assignments, quizzes, forums, etc.) within the course.
+
+   **Selected activity** — Only events that occur in a specific selected activity will trigger the automation. Enabling this option will make the 'Select activity' field visible, allowing you to choose which course activity to monitor.
+
+   *Note: The "Event context" setting helps you control the scope of event monitoring. For example, if you want to monitor submission events only from a specific assignment, use "Selected activity".*
+
+   ***Select activity:*** This field allows you to choose a specific course activity to monitor. Only events that occur in the selected activity will trigger the automation. This option is only available when 'Event context' is set to 'Selected activity'.
+
+   *Note: This field will only be available in the instance, not in the template, as it requires course-specific activities.*
+
+
+![Pulse-automation-instances - Condition](https://github.com/user-attachments/assets/29ca1435-8298-457b-8ea0-576bd8cac0e4)
 
 
 ## Notifications
@@ -527,19 +798,33 @@ To remove specific automation instances from the automation template, simply cli
 
 8. **Recipients**
 
-   The selected roles with the capability to receive notifications will be used for determining the recipients of notifications.
+   Select who will receive the notification. You can choose from:
+   - **User roles** with the capability to receive notifications (e.g., students, teachers, managers)
+   - **Custom email addresses** configured by the site administrator in the global settings
+
+   Custom email addresses appear in the format `Name (email@address.com)` and allow you to send notifications to external recipients such as department emails, support teams, or external stakeholders who don't have Moodle accounts.
+
+   *Note: Custom email recipients must be configured by the site administrator in Site administration → Plugins → Activity modules → Pulse → Pulse notifications before they appear in this dropdown.*
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'Recipients' in the instance; otherwise, the automation templates option of the 'Recipients' will be applied.`*
 
 9. **CC**
 
-   The selected roles with the capability to receive notifications will be used as a CC (Carbon Copy) to the main recipient.
+   Select additional recipients who will receive a Carbon Copy (CC) of the notification. You can choose from:
+   - **User roles** with the capability to receive notifications
+   - **Custom email addresses** configured by the site administrator
+
+   CC recipients receive a copy of the notification, and all recipients can see who else received the notification (both primary recipients and CC recipients).
 
    *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'CC' in the instance; otherwise, the automation templates option of the 'CC' will be applied.`*
 
 10. **BCC**
 
-      The selected roles with the capability to receive notifications will be used as a BCC (Blind Carbon Copy) to the main recipient.
+      Select additional recipients who will receive a Blind Carbon Copy (BCC) of the notification. You can choose from:
+      - **User roles** with the capability to receive notifications
+      - **Custom email addresses** configured by the site administrator
+
+      BCC recipients receive a copy of the notification, but unlike CC recipients, other recipients cannot see who received the BCC copy. This is useful for discreet monitoring or record-keeping purposes.
 
       *`Toggle button - If you enable the toggle button, the provided option will be applied for the 'BCC' in the instance; otherwise, the automation templates option of the 'BCC' will be applied.`*
 
